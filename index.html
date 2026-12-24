@@ -152,21 +152,493 @@ body.pad-on .pad{display:grid}
 .mb.two{padding:9px 14px;font-size:17px;border-color:var(--line)}.mb.two>i{margin-inline-start:auto;width:46px;height:26px;border-radius:14px;background:rgba(255,255,255,.22);position:relative;flex:none}.mb.two>i:after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}.mb.two.on2{border-color:#5be39b}.mb.two.on2>i{background:#2fae6c}.mb.two.on2>i:after{inset-inline-start:23px}
 .twb{text-align:center;font-weight:800;margin-bottom:12px;color:#5be39b}body.th-day .twb{color:#1b7a48}
 @media (max-height:600px) and (orientation:portrait){.menu{gap:7px}.mb.pri{padding:9px 16px}.mrow .mb{padding:7px 10px}.mb.two{padding:6px 12px}.logo{margin-bottom:9px}}
+
+/* 0.4 */
+.voice.card{display:grid}#onBody .btn:disabled{opacity:.45}
+.ncode{font-size:34px;font-weight:800;letter-spacing:6px;color:var(--gold,#d4af37);line-height:1.25}
+.seat{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:17px}
+.seat .dot{width:10px;height:10px;border-radius:50%;background:#666;flex:none}.seat .dot.on{background:#4cd07d}
+.week{display:flex;justify-content:center;gap:7px;margin:4px 0 12px}.week i{font-style:normal;width:36px;border:1px solid var(--line);border-radius:10px;padding:4px 0;line-height:1.15}.week b{display:block;font-size:12px;color:var(--mut);font-weight:600}.week u{text-decoration:none;font-size:17px;color:var(--mut)}.week i.on u{color:var(--acc)}.week i.now{border-color:var(--acc)}
+.dtw{display:flex;gap:12px;align-items:center;text-align:start;background:color-mix(in srgb,var(--acc) 12%,transparent);border-radius:14px;padding:10px 14px}.dtw>span{font-size:34px}.dtw p{margin:2px 0 0;line-height:1.4;font-size:15px}
+.anew{margin-top:10px;display:grid;gap:6px}.anew div{background:color-mix(in srgb,var(--acc) 14%,transparent);border-radius:12px;padding:7px 10px}.anew span{font-size:20px;margin-inline-end:6px}.anew b{color:var(--acc)}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:10px;max-width:800px;margin:0 auto}
+.ac{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:11px 13px}.ac>span{font-size:30px;filter:grayscale(1);opacity:.45}.ac>div{flex:1;min-width:0}.ac b{display:block;font-size:16px}.ac small{color:var(--mut);font-size:13.5px;line-height:1.35;display:block}.ac.on{border-color:var(--acc)}.ac.on>span{filter:none;opacity:1}
+.ac em{display:block;height:6px;border-radius:4px;background:var(--line);margin-top:7px;overflow:hidden}.ac em i{display:block;height:100%;background:var(--acc)}.ac u{text-decoration:none;font-size:12.5px;color:var(--mut)}
+.netwait{position:absolute;inset:0;place-items:center;background:rgba(8,6,20,.62);color:#fff;text-align:center;z-index:8}.netwait>div{background:#17132c;border:2px solid var(--acc);border-radius:18px;padding:16px 24px;max-width:80%}.netwait p{margin:0 0 6px;font-size:19px;font-weight:700;color:#fff}
+.netwait .btn{display:block;margin:4px auto 0}
+.tk.rec,#vPtt.rec{background:#c3203a!important;color:#fff;border-color:#fff!important;animation:recp 1s infinite}@keyframes recp{50%{box-shadow:0 0 0 9px rgba(255,70,90,.35)}}
+.voice.card{gap:10px}
+.netwait{display:none}.netwait.on{display:grid;pointer-events:auto;cursor:auto}#nwInfo{display:block;opacity:.7;margin-bottom:8px}
+.tk{display:none!important;font-size:20px}#gTalk{position:absolute;z-index:6;top:calc(58px + env(safe-area-inset-top));left:10px;width:50px;height:50px;background:rgba(25,15,45,.8);border-color:rgba(255,255,255,.4);color:#fff;touch-action:none;cursor:pointer}#gTalk.on{display:grid!important}body.hear #gTalk{box-shadow:0 0 0 4px #7dffc0}
+#nCode{flex:1;min-width:0;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font:inherit;font-size:22px;text-align:center;letter-spacing:4px;text-transform:uppercase}#onBody,#awBody{max-width:700px;width:100%;margin:0 auto}.voice.card button{padding:13px;border-radius:14px;border:1px solid var(--acc);background:transparent;color:var(--txt);font-weight:700;touch-action:none}.voice .dn{background:#2fae6c;color:#fff}
+.md .mb{width:100%;font-size:17px;padding:9px 14px;color:var(--txt);background:var(--bg2);border-color:var(--line)}.md .mb.sel2{border-color:#5be39b;box-shadow:0 0 0 1px #5be39b inset}.chips [data-who]{flex:1}#cv.mir{transform:scaleX(-1)}
+.ingame .snack{bottom:auto;top:calc(112px + env(safe-area-inset-top))}
+.mb.two{padding:8px 14px}
+@media (max-height:600px) and (orientation:portrait){.mrow{gap:7px}.mrow .mb{padding:5px 9px;font-size:15.5px}.mrow .mb small{font-size:11.5px}.mb.two{padding:4px 12px;font-size:15.5px}.logo h1{font-size:38px}.logo p{font-size:14px;margin-top:4px}.htop .ib{width:40px;height:40px}}
+@media (orientation:landscape) and (max-height:520px){.menu{gap:7px}.mrow{gap:7px}.mrow .mb,.mb.two{padding:5px 11px;font-size:15.5px}.mb.pri{padding:7px 14px;font-size:20px}.ingame .snack{top:62px}.md .btns:has(#pMu){grid-template-columns:1fr 1fr}#gTalk{top:62px}}
+.mrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.mrow .mb>span:last-child{min-width:0;overflow-wrap:anywhere}
+@media (max-width:350px){.mrow .mb{font-size:14px;padding:5px 7px;gap:6px}.mrow .em{width:22px;font-size:19px}.mrow .mb small{font-size:11px}}
 </style>
 </head>
 <body>
 <section class="screen on" id="home"><canvas id="homeCv"></canvas><div class="hwrap">
 <div class="htop"><div class="grp"><button class="ib" id="hSet" aria-label="settings">⚙️</button></div><div class="grp"><button class="ib" data-go="rules" aria-label="how to play">❓</button><button class="ib" id="hAbout" aria-label="about">ℹ️</button></div></div>
 <div class="hmain"><div class="logo"><h1><span class="lf">Rescue</span><span class="li">Nest</span></h1><p data-t="tagline"></p></div>
-<div class="menu"><button class="mb pri" id="hPlay"><span class="em">🚒</span><span><span data-t="play"></span><small id="hPlaySub"></small></span></button><div class="mrow"><button class="mb" data-go="levels"><span class="em">⭐</span><span><span data-t="levels"></span><small id="hLvSub"></small></span></button><button class="mb" id="hEnd"><span class="em">♾️</span><span><span data-t="endless"></span><small id="hEnSub"></small></span></button></div><button class="mb two" id="hTwo"><span class="em">👥</span><span><span data-t="two"></span><small id="hTwoSub"></small></span><i></i></button></div></div>
+<div class="menu"><button class="mb pri" id="hPlay"><span class="em">🚒</span><span><span data-t="play"></span><small id="hPlaySub"></small></span></button><div class="mrow"><button class="mb" data-go="levels"><span class="em">⭐</span><span><span data-t="levels"></span><small id="hLvSub"></small></span></button><button class="mb" id="hEnd"><span class="em">♾️</span><span><span data-t="endless"></span><small id="hEnSub"></small></span></button></div><div class="mrow"><button class="mb" id="hDay"><span class="em">📅</span><span><span data-t="daily"></span><small id="hDaySub"></small></span></button><button class="mb" data-go="awards"><span class="em">🏅</span><span><span data-t="awards"></span><small id="hAwSub"></small></span></button></div><button class="mb two" id="hTwo"><span class="em">👥</span><span><span data-t="two"></span><small id="hTwoSub"></small></span></button></div></div>
 <div class="badge">AppNest · <b>RescueNest</b> · v<span class="ver"></span></div></div></section>
 <section class="screen" id="levels"><div class="top"><button class="bk" data-back></button><h2 data-t="levels"></h2><span class="mut" id="lvStars"></span></div><div class="body"><div id="lgrid"></div></div></section>
+<section class="screen" id="awards"><div class="top"><button class="bk" data-back></button><h2 data-t="awards"></h2><span class="mut" id="awCount"></span></div><div class="body" id="awBody"></div></section>
+<section class="screen" id="online"><div class="top"><button class="bk" data-back></button><h2 data-t="play_online"></h2></div><div class="body" id="onBody"></div></section>
 <section class="screen" id="rules"><div class="top"><button class="bk" data-back></button><h2 data-t="r_title"></h2></div><div class="body rules" id="rulesBody"></div></section>
 <section class="screen" id="settings"><div class="top"><button class="bk" data-back></button><h2 data-t="settings"></h2></div><div class="body" id="setBody"></div></section>
 <section class="screen" id="about"><div class="top"><button class="bk" data-back></button><h2 data-t="about"></h2></div><div class="body" id="abBody"></div></section>
-<section class="screen" id="game"><div id="stage"><canvas id="cv"></canvas><div class="ghud"><button class="ib" id="gPause" aria-label="pause">⏸</button><span id="gH"></span><span id="gS"></span><span id="gP"></span></div><div id="gB"><s><i></i></s></div><div id="ready"></div></div></section>
+<section class="screen" id="game"><div id="stage"><canvas id="cv"></canvas><div class="ghud"><button class="ib" id="gPause" aria-label="pause">⏸</button><span id="gH"></span><span id="gS"></span><span id="gP"></span></div><button class="ib tk" id="gTalk" aria-label="talk">🎙</button><div class="netwait" id="netWait"><div><p data-t="on_lost"></p><small id="nwInfo" dir="ltr"></small><button class="btn sm" id="nwQuit" data-t="on_back_room"></button></div></div><div id="gB"><s><i></i></s></div><div id="ready"></div></div></section>
 <div class="snack" id="snack"></div>
 <input type="file" id="fileIn" accept=".json,application/json" hidden>
+<script>/* =====================================================================
+   NestRelay 1.0 — a detour for NestLink when two phones cannot reach each
+   other directly (router isolation, carrier NAT). Small MQTT 3.1.1 client
+   over WebSocket; every payload is AES-GCM encrypted with a key made from
+   the room code. Connections look like PeerJS data connections:
+   { open, send(obj), on(event, fn), close() }.
+   ===================================================================== */
+const NestRelay = (() => {
+  const BROKERS = ['wss://broker.hivemq.com:8884/mqtt', 'wss://broker.emqx.io:8084/mqtt']   // best first (measured from Israel);
+  const te = new TextEncoder(), td = new TextDecoder();
+  const rid = () => Math.random().toString(36).slice(2, 12);
+  const str = s => { const b = te.encode(s); return [b.length >> 8, b.length & 255, ...b]; };
+  function packet(type, head, body) {
+    let n = head.length + (body ? body.length : 0); const len = [];
+    do { let d = n % 128; n = Math.floor(n / 128); if (n) d |= 128; len.push(d); } while (n);
+    const out = new Uint8Array(1 + len.length + head.length + (body ? body.length : 0));
+    out[0] = type; out.set(len, 1); out.set(head, 1 + len.length); if (body) out.set(body, 1 + len.length + head.length);
+    return out;
+  }
+  function line(url, topics, onMsg, onState) {           // one broker, kept alive
+    let ws = null, up = false, dead = false, ping = 0, retry = 0, buf = new Uint8Array(0), pong = 0;
+    const set = v => { if (up !== v) { up = v; onState(v); } };
+    function open() {
+      clearTimeout(retry); if (dead) return;
+      try { ws = new WebSocket(url, 'mqtt'); } catch (e) { retry = setTimeout(open, 4000); return; }
+      const me = ws; ws.binaryType = 'arraybuffer'; buf = new Uint8Array(0);
+      const giveUp = setTimeout(() => { if (me === ws && !up) me.close(); }, 9000);
+      ws.onopen = () => me.send(packet(0x10, [...str('MQTT'), 4, 2, 0, 60, ...str('nest' + rid() + rid())]));
+      ws.onmessage = e => { const a = new Uint8Array(e.data), b = new Uint8Array(buf.length + a.length); b.set(buf); b.set(a, buf.length); buf = b; parse(me); };
+      ws.onerror = () => {};
+      ws.onclose = () => { clearTimeout(giveUp); if (me !== ws) return; clearInterval(ping); ws = null; set(false); if (!dead) retry = setTimeout(open, 2000); };
+    }
+    function parse(me) {
+      for (;;) {
+        let n = 0, m = 1, i = 1; if (buf.length < 2) return;
+        for (;;) { if (i >= buf.length) return; const d = buf[i++]; n += (d & 127) * m; m *= 128; if (!(d & 128)) break; }
+        if (buf.length < i + n) return;
+        const t = buf[0] >> 4, b = buf.slice(i, i + n); buf = buf.slice(i + n);
+        if (t === 2) { if (b[1]) { me.close(); return; } me.send(packet(0x82, [0, 1, ...topics.flatMap(x => [...str(x), 0])])); }
+        else if (t === 9) { pong = Date.now(); clearInterval(ping); ping = setInterval(() => { if (Date.now() - pong > 45000) { me.close(); return; } try { me.send(new Uint8Array([0xc0, 0])); } catch (e) {} }, 15000); set(true); }
+        else if (t === 13) pong = Date.now();
+        else if (t === 3) { const l = b[0] << 8 | b[1]; onMsg(b.slice(2 + l)); }
+      }
+    }
+    open();
+    return {
+      get up() { return up; }, backed: () => !!ws && ws.bufferedAmount > 24000,
+      pub: (topic, body) => { if (up) try { ws.send(packet(0x30, str(topic), body)); } catch (e) {} },
+      kick: () => { if (dead) return; if (ws) { const w = ws; ws = null; clearInterval(ping); try { w.close(); } catch (e) {} set(false); } open(); },
+      stop: () => { dead = true; clearTimeout(retry); clearInterval(ping); if (ws) { const w = ws; ws = null; setTimeout(() => { try { w.close(); } catch (e) {} }, 150); } }
+    };
+  }
+  /* role 'host': onConn(conn) for every guest who asks in · role 'guest': onConn(conn) once the host has answered */
+  function create(o) {
+    const me = rid(), conns = {}, lines = []; let key = null, base = '', stopped = false, syn = 0, out = Promise.resolve(), inn = Promise.resolve();
+    const host = o.role === 'host';
+    function seal(ln, topic, m) {
+      out = out.then(async () => { const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, te.encode(JSON.stringify(m)))), b = new Uint8Array(12 + c.length); b.set(iv); b.set(c, 12); ln.pub(topic, b); }).catch(() => {});
+    }
+    function conn(ln, other) {
+      const h = {}, c = { open: true, relay: true, peer: 'relay-' + other, ln, other, on: (k, f) => { (h[k] = h[k] || []).push(f); }, emit: (k, a) => (h[k] || []).forEach(f => f(a)),
+        send: d => { if (c.open) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, d }); }, backed: () => ln.backed(),
+        close: quiet => { if (!c.open) return; if (!quiet) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, x: 1 }); c.open = false; if (conns[other] === c) delete conns[other]; setTimeout(() => c.emit('close'), 0); } };
+      return c;
+    }
+    function got(ln, raw) {
+      inn = inn.then(async () => {
+        let m; try { m = JSON.parse(td.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12)))); } catch (e) { return; }
+        if (stopped || !m || !m.f) return; let c = conns[m.f];
+        if (m.s && host) { if (!c || !c.open || c.ln !== ln) { if (c) c.close(true); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } seal(ln, base + '/g/' + m.f, { f: me, a: 1 }); return; }
+        if (m.a && !host) { if (!Object.keys(conns).length) { clearInterval(syn); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } return; }
+        if (!c || c.ln !== ln) return;
+        if (m.x) { c.close(true); return; } if (m.d) c.emit('data', m.d);
+      });
+    }
+    function ask() { clearInterval(syn); let k = 0; const f = () => { if (stopped || Object.keys(conns).length) return; const n = k++, up = n < 4 ? lines.slice(0, 1).filter(l => l.up) : lines.filter(l => l.up); if (up.length) seal(up[Math.floor(n / 4) % up.length], base + '/h', { f: me, s: 1 }); }; f(); syn = setInterval(f, 1000); }
+    (async () => {
+      const dig = async s => new Uint8Array(await crypto.subtle.digest('SHA-256', te.encode(s)));
+      const id = await dig('nest-room|' + o.app + '|' + o.code), k = await dig('nest-key|' + o.app + '|' + o.code + '|' + o.app);
+      key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['encrypt', 'decrypt']); base = 'appnest/' + Array.from(id.slice(0, 16), x => x.toString(16).padStart(2, '0')).join('');
+      if (stopped) return;
+      (o.brokers || BROKERS).forEach(u => { const ln = line(u, [base + (host ? '/h' : '/g/' + me)], raw => got(ln, raw), v => { if (!v) for (const q in conns) if (conns[q].ln === ln) conns[q].close(true); if (o.onState) o.onState(); }); lines.push(ln); });
+      if (!host) ask();
+    })();
+    return { ask, wake: () => lines.forEach(l => l.kick()), get up() { return lines.some(l => l.up); }, stop: () => { for (const q in conns) conns[q].close(); clearInterval(syn); stopped = true; out.then(() => lines.forEach(l => l.stop())); } };
+  }
+  return { create };
+})();
+/* =====================================================================
+   NestLink 1.7 — AppNest online multiplayer module (WebRTC via PeerJS)
+   One file, drop into any AppNest game. No server of our own:
+   - a public PeerJS server only introduces the phones; game data, voice
+     and voice messages then travel directly phone-to-phone.
+   - star layout: the host is seat 0 and relays messages between guests,
+     so 2–6 players work; voice is a direct mesh (good up to ~4–5).
+   - every game message is sequenced and re-sent after a reconnect.
+   The game owns the session object (persist it with the game state) and
+   receives events through callbacks. See NESTLINK.md for the API.
+   1.1: sendTo(seat, d) — a private message to one seat only (card games:
+        the host deals each player only their own cards). Compatible with 1.0.
+        Heartbeat: a phone that vanished (app closed, no signal) is marked offline
+        within ~10 s instead of looking connected forever.
+        After a reconnect, if the other side already got more messages than we
+        remember sending (we restored an older saved session), numbering continues
+        after theirs instead of being silently ignored.
+   1.7: a voice message is confirmed by the other phone and sent again when it is not (onVoiceSent);
+        recording opens the microphone only while recording, so Android keeps the loudspeaker.
+   1.6: a failed voice call or a late 'peer-unavailable' no longer marks an open room as lost;
+        no PeerJS calls to friends who are on the relay.
+   1.5: over a relay the greeting is repeated until answered (one lost message used to leave
+        both sides waiting for ever).
+   1.4: opt.relay — when the phones cannot reach each other directly within a few seconds,
+        the room goes through NestRelay (encrypted). No live calls there: push-to-talk
+        is sent as a short voice message when the button is let go. api.relayed tells.
+   1.3: the room survives the host leaving the screen (sending the invite in WhatsApp!):
+        a lost line to the introduction server is not an error — we reconnect with the
+        same code and the same token, at once when the page is visible again. The code
+        never changes after it was shown. L.problem = null | 'nf' | 'slow' | 'net'.
+   1.2: a guest who reloads the page returns to the same seat.
+   1.2: fast(d) — live state for real-time games: goes out only on an open line, is not
+        numbered, stored or re-sent (onFast). Use send() for anything that must arrive.
+   ===================================================================== */
+const NestLink = (() => {
+  const CDNS = ['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js', 'https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.5/peerjs.min.js'];
+  const ICE = [{ urls: 'stun:stun.l.google.com:19302' }, { urls: 'stun:stun1.l.google.com:19302' }, { urls: 'stun:stun.cloudflare.com:3478' }];
+  const AB = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  const genCode = (n = 5) => Array.from({ length: n }, () => AB[Math.floor(Math.random() * AB.length)]).join('');
+  const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+  function loadScript(u) { return new Promise((res, rej) => { const s = document.createElement('script'); s.src = u; s.onload = res; s.onerror = rej; document.head.appendChild(s); setTimeout(rej, 12000); }); }
+  async function loadPeer() { if (window.Peer) return true; for (const u of CDNS) { try { await loadScript(u); if (window.Peer) return true; } catch (e) {} } return false; }
+  const b64 = buf => { let s = '', a = new Uint8Array(buf); for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000)); return btoa(s); };
+  const unb64 = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
+
+  function create(opt) {
+    const L = { status: 'off', lastErr: null, peer: null, conns: {}, retry: null, chunks: {}, calls: {}, audio: {}, mic: null, talking: false, openMic: false, rec: null, seen: {}, hb: {}, hbT: null, problem: null, fails: 0, idFails: 0, tried: 0, wanted: 0, hidden: 0, relay: null, since: 0, ptt: false };
+    let S = null;                                         // the session — owned and persisted by the game
+    const ev = (k, ...a) => { try { opt[k] && opt[k](...a); } catch (e) { console.error(e); } };
+    const persist = () => ev('persist', S);
+    const roomId = c => (opt.app || 'nest') + '-v1-' + c.toLowerCase();
+    const max = () => opt.maxPlayers || 2;
+    const isHost = () => S && S.role === 'host';
+    function peerOpts() {
+      const q = new URLSearchParams(location.search), o = { debug: 0, config: { iceServers: opt.iceServers || ICE } };
+      if (q.get('peerhost')) { o.host = q.get('peerhost'); o.port = +(q.get('peerport') || 9000); o.path = '/'; o.secure = false; }   // test servers only
+      return o;
+    }
+    function setStatus(st, err) { L.status = st; if (err !== undefined) L.lastErr = err; ev('onStatus', st, L.lastErr); }
+    const link = seat => S.links[seat] || (S.links[seat] = { seq: 0, lastIn: 0, out: [] });
+    const rosterEntry = seat => S.roster.find(p => p.seat === seat);
+    function rawTo(seat, m) { const c = L.conns[seat]; try { if (c && c.open) c.send(m); } catch (e) {} }
+    function rawAll(m, except) { for (const s in L.conns) if (+s !== except) rawTo(+s, m); }
+
+    /* ---------- starting ---------- */
+    async function start(session) {
+      close(true); S = session; if (!S.token) S.token = uid() + uid(); persist(); L.tried = L.since = Date.now(); if (isHost()) relayOn();
+      L.hbT = setInterval(beat, 3000);                   // after close(), which clears it
+      setStatus('connecting');
+      if (!(await loadPeer())) { if (!opt.relay || !S) { setStatus('error', 'load'); return false; } relayOn(); return true; }
+      if (S !== session) return false;
+      const peer = L.peer = new Peer(isHost() ? roomId(S.code) : undefined, Object.assign(peerOpts(), { token: S.token }));
+      peer.on('open', id => {
+        L.fails = 0; L.idFails = 0; if (L.problem === 'net') L.problem = null;
+        S.pid = id; if (isHost()) { const me = rosterEntry(0); if (me) { me.pid = id; me.online = true; } }
+        persist(); if (!isOpen()) { setStatus(isHost() ? 'waiting' : 'connecting'); if (!isHost()) connectHost(); }
+      });
+      peer.on('connection', c => { if (isHost()) attach(c, null); });
+      peer.on('call', onCall);
+      peer.on('disconnected', () => setTimeout(() => { if (L.peer === peer) revive(); }, 1200));
+      peer.on('error', e => {
+        const t = e && e.type;
+        if (t === 'unavailable-id') {                     // someone else holds the id
+          if (++L.idFails > 8 && S.roster.length < 2) { L.idFails = 0; S.code = genCode(); persist(); ev('onCode', S.code); }
+          return;                                         // beat() starts again with the same code
+        }
+        if (t === 'peer-unavailable') { if (isHost() || isOpen()) return; L.wanted = 0; L.problem = 'nf'; setStatus('notfound', 'nf'); scheduleRetry(); return; }
+        if (/network|server-error|socket/.test(t || '')) { if (++L.fails > 3) L.problem = 'net'; if (!isOpen()) setStatus('connecting', 'net'); }
+      });
+      return true;
+    }
+    function host(code) {
+      return start({ role: 'host', code: code || genCode(), seat: 0, cid: uid(), roster: [{ seat: 0, name: opt.name ? opt.name() : '', online: true, cid: null, voice: false }], links: {} });
+    }
+    function join(code) { let id = uid(); try { const k = 'nl_' + code.toUpperCase(); id = sessionStorage.getItem(k) || id; sessionStorage.setItem(k, id); } catch (e) {} return start({ role: 'guest', code: code.toUpperCase(), seat: null, cid: id, roster: [], links: {} }); }
+    function resume(session) { return start(session); }
+    const forced = typeof location !== 'undefined' && /[?&]relay=1/.test(location.search);   // tests: pretend there is no direct way
+    function relayOn() {
+      if (!opt.relay || L.relay || !S) return;
+      const q = new URLSearchParams(location.search).get('relayhost');
+      L.relay = NestRelay.create({ app: opt.app || 'nest', code: S.code, role: S.role, brokers: q ? q.split(',') : undefined, onConn: c => {
+        if (!isHost() && L.conns[0] && L.conns[0].open) { c.close(); return; }
+        attach(c, isHost() ? null : 0);
+      } });
+    }
+    const relayed = () => Object.values(L.conns).some(c => c.relay && c.open);
+    function revive() {                                   // line to the introduction server is down → bring it back, same id
+      const p = L.peer; if (!S || !p) return;
+      if (p.destroyed || (!p.open && !p.disconnected && Date.now() - L.tried > 15000)) { if (!isOpen()) start(S); return; }
+      if (p.disconnected) { L.tried = Date.now(); try { p.reconnect(); } catch (e) {} }
+    }
+    function wake() {                                     // the page is on screen again, or the network is back
+      if (S && L.relay && L.hidden && Date.now() - L.hidden > 8000 && !(isOpen() && !relayed())) L.relay.wake();
+      if (!S || !L.peer) { L.hidden = 0; return; }
+      const away = L.hidden ? Date.now() - L.hidden : 99999, p = L.peer; L.hidden = 0;
+      if (away > 8000 && !p.destroyed && p.open) { try { p.disconnect(); } catch (e) {} }   // the socket may be dead without knowing it
+      revive(); if (!isHost() && !isOpen()) scheduleRetry();
+    }
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', () => { if (document.hidden) L.hidden = Date.now(); else wake(); });
+      window.addEventListener('online', wake);
+    }
+    function scheduleRetry() { clearTimeout(L.retry); if (S && !isHost() && !(L.conns[0] && L.conns[0].open)) L.retry = setTimeout(connectHost, L.wanted ? 9000 : 3000); }
+    function connectHost() {
+      if (!isHost() && S && !isOpen() && (forced || Date.now() - L.since > 6000)) { if (L.relay) L.relay.ask(); else relayOn(); }
+      if (forced) { scheduleRetry(); return; }
+      if (!L.peer || L.peer.destroyed || (L.conns[0] && L.conns[0].open)) return; if (!L.peer.open) { revive(); L.wanted = 0; scheduleRetry(); return; } if (!L.wanted) L.wanted = Date.now(); else if (Date.now() - L.wanted > 25000) { L.problem = 'slow'; setStatus('connecting', 'slow'); } attach(L.peer.connect(roomId(S.code), { reliable: true, serialization: 'json' }), 0); scheduleRetry(); }
+
+    /* ---------- connections ---------- */
+    function attach(c, seat) {
+      let greeted = false, tries = 0;                     // 1.5
+      let mySeat = seat;                                  // the seat at the other end of this connection
+      const onOpen = () => {
+        if (!isHost()) { L.conns[0] = c; const greet = () => {
+          if (greeted || !S || L.conns[0] !== c || !c.open) return;
+          if (++tries > 9) { try { c.close(); } catch (e) {} return; }     // 1.5: nobody answers on this line → ask for a new one
+          if (c.relay) setTimeout(greet, 900);            // 1.5: a relay may drop the greeting or its answer → say it again until answered
+          rawTo(0, { t: 'hi', cid: S.cid, name: opt.name ? opt.name() : '', have: link(0).lastIn, fresh: !link(0).lastIn && !link(0).seq, v: opt.version, hb: 1 }); }; greet(); }
+      };
+      if (c.open) onOpen(); else c.on('open', onOpen);
+      c.on('data', m => {
+        if (!m || !m.t) return;
+        const key = isHost() ? mySeat : 0;                // 1.1 heartbeat: remember when we last heard from them
+        if (key != null) L.seen[key] = Date.now();
+        if (m.t === 'ping') { if (key != null) { L.hb[key] = 1; if (m.q > link(key).lastIn) rawTo(key, { t: 'need', have: link(key).lastIn }); } return; }   // 1.4: q = last number sent → a lost message is asked for again
+        if (isHost() && m.t === 'hi' && mySeat != null && L.conns[mySeat] === c) {   // 1.5: the same greeting again — our answer was lost
+          rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 }); return;
+        }
+        if (isHost() && m.t === 'hi') {                   // a guest introduces itself → give it a seat (same seat when it comes back)
+          let p = S.roster.find(x => x.cid === m.cid);
+          if (!p && S.roster.length >= max()) { p = S.roster.find(x => x.seat && !x.online); if (p) { p.cid = m.cid; delete S.links[p.seat]; } }   // 1.2: a friend who reopened the page gets the empty seat back
+          else if (p && m.fresh) delete S.links[p.seat];                       // 1.2: page was reloaded — old messages are of no use to it
+          if (!p) {
+            if (S.roster.length >= max()) { try { c.send({ t: 'full' }); c.close(); } catch (e) {} return; }
+            let s = 1; while (S.roster.some(x => x.seat === s)) s++;
+            p = { seat: s, cid: m.cid, name: '', online: true, voice: false }; S.roster.push(p); S.roster.sort((a, b) => a.seat - b.seat);
+            ev('onJoin', s);
+          }
+          mySeat = p.seat; p.name = (m.name || '').slice(0, 20); p.online = true; p.pid = c.peer;
+          if ((m.have || 0) > link(mySeat).seq) link(mySeat).seq = m.have;   // 1.1: we restored an older session — keep numbering after what they already got
+          if (L.conns[mySeat] && L.conns[mySeat] !== c) { try { L.conns[mySeat].close(); } catch (e) {} }
+          L.conns[mySeat] = c; L.seen[mySeat] = Date.now(); L.hb[mySeat] = m.hb ? 1 : 0;   // 1.1 phones announce the heartbeat
+          rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 });
+          link(mySeat).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(mySeat, x));
+          if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
+          L.problem = null; persist(); broadcastRoster(); setStatus('open'); callEveryone();
+          return;
+        }
+        if (!isHost() && m.t === 'hi') {
+          if (greeted) return; greeted = true;
+          S.seat = m.seat; S.roster = m.roster || []; L.seen[0] = Date.now(); L.hb[0] = m.hb ? 1 : 0;
+          if ((m.have || 0) > link(0).seq) link(0).seq = m.have;            // 1.1: same protection on the guest side
+          persist();
+          link(0).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(0, x));
+          if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
+          clearTimeout(L.retry); L.wanted = 0; L.problem = null; setStatus('open'); ev('onRoster', S.roster); callEveryone(); return;
+        }
+        if (m.t === 'full') { setStatus('full', 'full'); close(true); return; }
+        onData(m, isHost() ? mySeat : 0);
+      });
+      const gone = () => {
+        if (isHost()) { if (mySeat == null || L.conns[mySeat] !== c) return; delete L.conns[mySeat]; const p = rosterEntry(mySeat); if (p) p.online = false; persist(); broadcastRoster(); setStatus(Object.keys(L.conns).length ? 'open' : 'waiting'); }
+        else { if (L.conns[0] !== c) return; delete L.conns[0]; L.since = c.relay ? 0 : Date.now(); setStatus('reconnecting'); scheduleRetry(); }
+        stopAudioFrom(mySeat);
+      };
+      c.on('close', gone); c.on('error', gone);
+    }
+    function broadcastRoster() { if (!isHost()) return; rawAll({ t: 'roster', roster: S.roster }); ev('onRoster', S.roster); }
+
+    /* ---------- messages ---------- */
+    function onData(m, via) {
+      if (m.t === 'f') { ev('onFast', m.d, via); return; }
+      if (m.t === 'roster') { S.roster = m.roster; persist(); ev('onRoster', S.roster); callEveryone(); return; }
+      if (m.t === 'need') { link(via).out.filter(x => x.seq > m.have).forEach(x => rawTo(via, x)); return; }
+      if (m.t === 'va') { const o = L.vmOut && L.vmOut[m.id]; if (o) { clearTimeout(o.t); delete L.vmOut[m.id]; ev('onVoiceSent', true); } return; }
+      if (m.t === 'emo' || m.t === 'talk' || m.t === 'vm') {
+        if (isHost()) rawAll(m, via);                     // relay to the other guests
+        if (m.t === 'emo') ev('onEmoji', m.e, m.from);
+        else if (m.t === 'talk') { const p = rosterEntry(m.from); if (p) p.talking = m.on; ev('onTalk', m.from, m.on); }
+        else gotChunk(m, via);
+        return;
+      }
+      if (m.t === 'voice') { const p = rosterEntry(m.from); if (p) p.voice = m.on; if (isHost()) { rawAll(m, via); broadcastRoster(); } callEveryone(); return; }
+      if (m.t !== 'm') return;
+      const lk = link(via);
+      if (m.seq <= lk.lastIn) return;
+      if (m.seq > lk.lastIn + 1) { rawTo(via, { t: 'need', have: lk.lastIn }); return; }
+      lk.lastIn = m.seq; persist();
+      if (isHost() && max() > 2 && !m.p) for (const p of S.roster) if (p.seat !== 0 && p.seat !== m.from) seqTo(p.seat, m.d, m.from);
+      ev('onMessage', m.d, m.from);
+    }
+    function seqTo(seat, d, from, priv) {
+      const lk = link(seat), m = { t: 'm', seq: ++lk.seq, from, d }; if (priv) m.p = 1;
+      lk.out.push(m); if (lk.out.length > 300) lk.out.splice(0, lk.out.length - 300);
+      rawTo(seat, m); const c = L.conns[seat];
+      if (c && c.relay) [350, 900, 1700].forEach(ms => setTimeout(() => { if (L.conns[seat] === c) rawTo(seat, m); }, ms));   // a relay may drop one; copies are ignored by number
+    }
+    function send(d) {                                    // reliable, ordered, reaches every other player
+      if (!S) return;
+      if (isHost()) { for (const p of S.roster) if (p.seat !== 0) seqTo(p.seat, d, 0); }
+      else seqTo(0, d, S.seat);
+      persist();
+    }
+    function sendTo(seat, d) {                            // private: host → one guest, or guest → host only (not relayed)
+      if (!S || seat === S.seat) return;
+      if (isHost()) { if (S.roster.some(p => p.seat === seat)) seqTo(seat, d, 0, true); }
+      else seqTo(0, d, S.seat, true);
+      persist();
+    }
+    function fast(d) {                                    // false = the line is backed up, try again with fresher state
+      if (!S) return false;
+      for (const s in L.conns) { const c = L.conns[s], dc = c && c.dataChannel; if (c && c.backed && c.backed() || dc && dc.bufferedAmount > 24000 || c && c.bufferSize > 2) return false; }
+      rawAll({ t: 'f', d }); return true;
+    }
+    function emoji(e) { if (S) rawAll({ t: 'emo', e, from: S.seat }); }
+    const isOpen = () => !!S && (isHost() ? Object.values(L.conns).some(c => c.open) : !!(L.conns[0] && L.conns[0].open));
+
+    /* ---------- voice: push-to-talk / open mic (direct mesh) ---------- */
+    async function micOn() {
+      if (L.mic) return true;
+      try { L.mic = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); }
+      catch (e) { ev('onMicError', e && e.name); return false; }
+      L.mic.getAudioTracks().forEach(t => t.enabled = L.openMic);
+      const me = rosterEntry(S.seat); if (me) me.voice = true;
+      const m = { t: 'voice', on: true, from: S.seat }; rawAll(m);
+      callEveryone(); return true;
+    }
+    function callEveryone() {                             // each phone with a mic sends its own one-way audio call to every other phone
+      if (!L.mic || !L.peer || !S) return;
+      for (const p of S.roster) {
+        if (p.seat === S.seat || !p.online || !p.pid || /^relay-/.test(p.pid) || (L.conns[p.seat] || {}).relay) continue;
+        const c = L.calls[p.seat]; if (c && !c._dead) continue;
+        try { const call = L.peer.call(p.pid, L.mic, { metadata: { seat: S.seat } }); L.calls[p.seat] = call; call.on('close', () => { call._dead = true; }); call.on('error', () => { call._dead = true; }); } catch (e) {}
+      }
+    }
+    function onCall(call) {
+      call.answer();                                      // receive only — our own audio goes out on our own call
+      call.on('stream', st => {
+        const seat = call.metadata && call.metadata.seat;
+        let a = L.audio[seat]; if (!a) { a = L.audio[seat] = document.createElement('audio'); a.autoplay = true; a.setAttribute('playsinline', ''); a.style.display = 'none'; document.body.appendChild(a); }
+        a.srcObject = st; const p = a.play(); if (p && p.catch) p.catch(() => ev('onAudioBlocked'));
+      });
+    }
+    function stopAudioFrom(seat) { const a = L.audio[seat]; if (a) { a.srcObject = null; a.remove(); delete L.audio[seat]; } const c = L.calls[seat]; if (c) { try { c.close(); } catch (e) {} delete L.calls[seat]; } }
+    async function talk(on) {
+      if (relayed()) {                                    // walkie-talkie: record while held, send on release
+        L.ptt = on; if (!on) { recStop(); rawAll({ t: 'talk', on: false, from: S.seat }); return true; }
+        const ok = await recStart(20); if (ok) { rawAll({ t: 'talk', on: true, from: S.seat }); if (!L.ptt) recStop(); } return ok;
+      }
+      if (on && !(await micOn())) return false;
+      if (!L.mic) return false;
+      L.talking = on || L.openMic; L.mic.getAudioTracks().forEach(t => t.enabled = L.talking);
+      rawAll({ t: 'talk', on: L.talking, from: S.seat }); return true;
+    }
+    async function setOpenMic(on) { if (on && relayed()) { ev('onRelayNoLive'); return false; } L.openMic = on; if (on && !(await micOn())) { L.openMic = false; return false; } return talk(on); }
+
+    /* ---------- voice messages ---------- */
+    async function recStart(maxSec) {
+      if (L.rec || L.recWait) return false;
+      let src = null; L.recWait = true;
+      if (!L.mic) try { src = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); } catch (e) { L.recWait = false; ev('onMicError', e && e.name); return false; }
+      L.recWait = false; const track = (src || L.mic).getAudioTracks()[0].clone(); track.enabled = true; const free = () => { track.stop(); if (src) src.getTracks().forEach(t => t.stop()); };
+      if (!S) { free(); return false; }
+      const st = new MediaStream([track]), mime = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/webm', 'audio/mp4'].find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
+      let r; try { r = new MediaRecorder(st, mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { free(); ev('onMicError', 'rec'); return false; }
+      const parts = [], t0 = Date.now();
+      L.rec = { r, track, t0, timer: setTimeout(() => recStop(), (maxSec || 20) * 1000) };
+      r.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
+      r.onstop = async () => {
+        free();
+        const dur = Math.round((Date.now() - t0) / 100) / 10, blob = new Blob(parts, { type: r.mimeType || mime || 'audio/webm' });
+        if (L.rec && L.rec.cancel || dur < .4 || !blob.size) { L.rec = null; ev('onRecState', false); return; }
+        L.rec = null; ev('onRecState', false);
+        const data = b64(await blob.arrayBuffer()), id = uid(), CH = 12000, n = Math.ceil(data.length / CH);
+        if (!S) return; L.vmOut = L.vmOut || {}; const o = L.vmOut[id] = { tries: 0 }, from = S.seat;
+        const out = () => {
+          if (!S || L.vmOut[id] !== o) return; if (o.tries++ > 3) { delete L.vmOut[id]; ev('onVoiceSent', false); return; }
+          for (let i = 0; i < n; i++) rawAll({ t: 'vm', id, i, n, dur, mime: blob.type, from, data: data.slice(i * CH, (i + 1) * CH) });
+          o.t = setTimeout(out, 2500 + n * 250);
+        }; out();
+        ev('onVoiceMsg', URL.createObjectURL(blob), dur, S.seat, true);
+      };
+      r.start(); ev('onRecState', true, t0); return true;
+    }
+    function recStop(cancel) { if (!L.rec) return; clearTimeout(L.rec.timer); L.rec.cancel = !!cancel; try { L.rec.r.stop(); } catch (e) {} }
+    function gotChunk(m, via) {
+      L.vmIn = L.vmIn || []; if (L.vmIn.includes(m.id)) { rawTo(via, { t: 'va', id: m.id }); return; }
+      const c = L.chunks[m.id] || (L.chunks[m.id] = { parts: [], got: 0, t: Date.now() });
+      if (c.parts[m.i] == null) { c.parts[m.i] = m.data; c.got++; }
+      if (c.got === m.n) { delete L.chunks[m.id]; L.vmIn.push(m.id); if (L.vmIn.length > 40) L.vmIn.shift(); rawTo(via, { t: 'va', id: m.id }); const blob = new Blob([unb64(c.parts.join(''))], { type: m.mime || 'audio/webm' }); ev('onVoiceMsg', URL.createObjectURL(blob), m.dur, m.from, false); }
+      for (const k in L.chunks) if (Date.now() - L.chunks[k].t > 60000) delete L.chunks[k];
+    }
+
+    /* ---------- 1.1 heartbeat ----------
+       A phone that closes the app or loses signal often never fires 'close'. Every 3 s we ping
+       everyone; a peer that pings (1.1+) but has been silent for 10 s is treated as gone.
+       Peers on 1.0 never ping, so they are never dropped by mistake. */
+    function beat() {
+      if (!S) return;
+      const now = Date.now(); revive();
+      if (!isHost() && !isOpen()) { if (!L.peer) connectHost(); else if (!L.relay && now - L.since > 4000) relayOn(); }
+      for (const k in L.conns) {
+        const s = +k; rawTo(s, { t: 'ping', q: link(s).seq });
+        if (!L.hb[s] || now - (L.seen[s] || now) < 10000) continue;
+        L.hb[s] = 0; const c = L.conns[s]; delete L.conns[s]; try { c.close(); } catch (e) {}
+        stopAudioFrom(s);
+        if (isHost()) { const p = rosterEntry(s); if (p) p.online = false; persist(); broadcastRoster(); setStatus(Object.keys(L.conns).length ? 'open' : 'waiting'); }
+        else { setStatus('reconnecting'); scheduleRetry(); }
+      }
+    }
+
+    /* ---------- closing ---------- */
+    function close(keepSession) {
+      clearTimeout(L.retry); clearInterval(L.hbT); L.hbT = null;
+      Object.keys(L.audio).forEach(s => stopAudioFrom(+s));
+      for (const s in L.conns) { try { L.conns[s].close(); } catch (e) {} }
+      L.conns = {};
+      if (L.mic) { L.mic.getTracks().forEach(t => t.stop()); L.mic = null; }
+      L.calls = {}; L.talking = false;
+      if (L.relay) { L.relay.stop(); L.relay = null; }
+      try { if (L.peer) L.peer.destroy(); } catch (e) {}
+      L.peer = null; if (!keepSession) S = null; setStatus('off');
+    }
+
+    return {
+      host, join, resume, close, send, sendTo, fast, emoji, isOpen, talk, setOpenMic, recStart, recStop,
+      get status() { return L.status; }, get error() { return L.lastErr; }, get problem() { return L.problem; }, get relayed() { return relayed(); }, isLive: () => isOpen(), get session() { return S; },
+      get seat() { return S ? S.seat : null; }, get roster() { return S ? S.roster : []; },
+      get micReady() { return !!L.mic; }, get talking() { return L.talking; }, get openMic() { return L.openMic; }, get recording() { return !!L.rec; },
+      inviteURL: () => location.origin + location.pathname + '?join=' + (S ? S.code : ''),
+      _L: L
+    };
+  }
+  return { create, genCode, loadPeer };
+})();
+</script>
 <script>/* RescueNest engine: bouncing, catching, level building. Pure, no DOM, fixed step 1/60.
    World: x 0..900, y = height above the ground. Building on the left, ambulance on the right. */
 (function(){
@@ -252,33 +724,34 @@ function fits(S,L){ // can one trampoline be under every landing?
  return true;}
 function pick(m,r){var s=0,k;for(k in m)s+=m[k];s*=r();for(k in m)if((s-=m[k])<0)return k;return'baby';}
 function make(lv,o){o=o||{};var d=DF[o.diff||'normal'],L=lv?lvl(lv):null,S={lv:lv,w:o.w||world(lv),boss:L&&L.hp?{hp:L.hp,max:L.hp,x:560,y:690,hit:0,t:0,next:L.water*.6}:null,net:0,sh:[],off:0,co:o.co?1:0,tl:300,tr:600,hw:HALF,seed:o.seed||(lv?lv*7919+11:1),d:d,t:0,x:450,tx:450,vx:0,ps:[],ob:[],land:[],ev:[],id:0,hearts:d.h,saved:0,lost:0,out:0,score:0,combo:0,best:0,over:0,ns:1.2,broke:0,wide:0,slow:0,wave:0,perf:0,n:L&&L.n?L.n:1e9,hop:0};
- S.r=rng(S.seed+(o.diff==='hard'?5:o.diff==='easy'?9:0));setup(S);return S;}
+ S.rs=(S.seed+(o.diff==='hard'?5:o.diff==='easy'?9:0))>>>0||1;S.small=o.small?1:0;S.fast=o.fast?1:0;if(o.one)S.hearts=1;S.f=0;setup(S);return S;}
+function rnd(S){return function(){var s=S.rs=S.rs+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 function setup(S){var L=S.lv?lvl(S.lv):null,w=S.out/10;if(L){S.pace=L.pace*S.d.p;S.v=L.v*S.d.v;S.sp=L.sp*S.d.sp;S.mix=L.mix;S.pot=L.pot||0;S.wind=L.wind||0;S.wave=L.wave||0;S.g=L.g||1;S.fire=L.fire||0;S.water=L.water;}
  else{S.pace=Math.max(1.05,2.7-w*.2)*S.d.p;S.v=Math.min(1100,340+w*62)*S.d.v;S.sp=Math.min(1.22,.84+w*.03)*S.d.sp;S.mix=w<1?{baby:1}:w<2?{baby:3,umb:1}:w<3?{baby:3,umb:1,fat:1}:w<4?{baby:3,umb:1,fat:1,twin:1}:{baby:4,umb:1,fat:1,twin:1,cat:1,gran:1};S.wind=S.w===2?80:0;S.fire=S.w===3||S.w===5?7:0;S.wave=S.w===4?55:0;S.g=S.w===5?.48:1;if(S.w===4&&w>=2)S.mix.peng=1;if(S.w===5&&w>=1)S.mix.alien=1;S.pot=w<2?0:Math.max(4,8-Math.floor(w/2));}}
-function spawn(S){var r=S.r,left=S.n-S.out;for(var tr=0;tr<9;tr++){var k=pick(S.mix,r);if(k==='twin'&&left<2)k='baby';var fl=Math.floor(r()*3),t=S.t+.75,a=plan(k,fl,r,t,S.wind,S.g),L=lands(a),b=null;if(k==='twin'){b=a.map(function(q){var c={};for(var z in q)c[z]=q[z];c.t0+=.3;c.t1+=.3;return c;});L=L.concat(lands(b));}
+function spawn(S){var r=rnd(S),left=S.n-S.out;for(var tr=0;tr<9;tr++){var k=pick(S.mix,r);if(k==='twin'&&left<2)k='baby';var fl=Math.floor(r()*3),t=S.t+.75,a=plan(k,fl,r,t,S.wind,S.g),L=lands(a),b=null;if(k==='twin'){b=a.map(function(q){var c={};for(var z in q)c[z]=q[z];c.t0+=.3;c.t1+=.3;return c;});L=L.concat(lands(b));}
   if(!fits(S,L))continue;S.land=S.land.concat(L);var sk=Math.floor(r()*5),co=Math.floor(r()*6);S.ps.push({id:++S.id,k:k,a:a,i:0,st:'wait',t0:t,fl:fl,sk:sk,co:co,x:150,y:FL[fl],rot:0});S.out++;if(b){S.ps.push({id:++S.id,k:k,a:b,i:0,st:'wait',t0:t+.3,fl:fl,sk:sk,co:co,x:150,y:FL[fl],rot:0});S.out++;}
-  S.ev.push({k:'warn',fl:fl});return true;}return false;}
+  S.ev.push({k:'warn',fl:fl,id:S.id});return true;}return false;}
 function bad(k){return k==='pot'||k==='fire';}
-function thing(S,k){var r=S.r,n=k==='water'?30:12;for(var i=0;i<n;i++){var x=bad(k)?250+r()*440:270+r()*430,T=k==='pot'?1.25:k==='fire'?1.35:k==='water'?2.1+i*.05:2.6,tl=S.t+T+.4,ok=true;if(k==='water'&&!fits(S,[{t:tl,x:x}]))continue;if(bad(k))S.land.forEach(function(l){if(Math.abs(l.t-tl)<.6&&Math.abs(l.x-x)<HALF*2.1)ok=false;});if(!ok)continue;if(k==='water')S.land.push({t:tl,x:x,w:1});S.ob.push({id:++S.id,k:k,x:x,x0:k==='fire'?(S.boss?S.boss.x:640):x,cx:x,t0:S.t+.4,tl:tl,y:760,done:0});if(k==='fire')S.ev.push({k:'spit',x:x});return true;}}
+function thing(S,k){var r=rnd(S),n=k==='water'?30:12;for(var i=0;i<n;i++){var x=bad(k)?250+r()*440:270+r()*430,T=k==='pot'?1.25:k==='fire'?1.35:k==='water'?2.1+i*.05:2.6,tl=S.t+T+.4,ok=true;if(k==='water'&&!fits(S,[{t:tl,x:x}]))continue;if(bad(k))S.land.forEach(function(l){if(Math.abs(l.t-tl)<.6&&Math.abs(l.x-x)<HALF*2.1)ok=false;});if(!ok)continue;if(k==='water')S.land.push({t:tl,x:x,w:1});S.ob.push({id:++S.id,k:k,x:x,x0:k==='fire'?(S.boss?S.boss.x:640):x,cx:x,t0:S.t+.4,tl:tl,y:760,done:0});if(k==='fire')S.ev.push({k:'spit',x:x});return true;}}
 function step(S,dt){if(S.over)return;var rd=dt;S.slow=Math.max(0,S.slow-rd);S.wide=Math.max(0,S.wide-rd);S.broke=Math.max(0,S.broke-rd);
  // trampoline
  var wv=0;if(S.wave){var ph=S.t%11;wv=ph>5?Math.sin((ph-5)/6*Math.PI*2)*S.wave:0;if(ph>4&&ph-dt*S.sp<=4)S.ev.push({k:'wave'});}S.off=wv;
  if(S.co){var gp=Math.max(110,Math.min(310+(S.wide>0?90:0),S.tr-S.tl)),md=(S.tl+S.tr)/2;S.gap=(S.gap||248)+Math.max(-1800*rd,Math.min(1800*rd,gp-(S.gap||248)));S.hw=S.gap/2-40;S.tx=md;}
  var tx=Math.max(170,Math.min(760,S.tx))+wv,dx=tx-S.x,mv=Math.max(-VMAX*rd,Math.min(VMAX*rd,dx));S.x+=mv;S.vx=mv/rd;S.hop=Math.max(0,S.hop-rd*4);
- dt*=S.sp*(S.slow>0?.55:1);S.t+=dt;
+ dt*=S.sp*(S.fast?1.18:1)*(S.slow>0?.55:1);S.t+=dt;S.f++;
  // who jumps next
- S.ns-=dt;if(S.out<S.n&&S.ns<=0){if(spawn(S)){S.ns=S.pace*(.75+S.r()*.5);if(!S.lv&&S.out%10===0)setup(S);if(S.pot&&S.out%S.pot===0)thing(S,'pot');if(S.fire&&S.out%S.fire===0)thing(S,'fire');if(S.out%9===5)thing(S,(S.w>1||S.boss||!S.lv?['wide','slow','heart','heli']:['wide','slow','heart'])[Math.floor(S.r()*(S.w>1||S.boss||!S.lv?4:3))]);}else S.ns=.12;}
+ S.ns-=dt;if(S.out<S.n&&S.ns<=0){if(spawn(S)){S.ns=S.pace*(.75+rnd(S)()*.5);if(!S.lv&&S.out%10===0)setup(S);if(S.pot&&S.out%S.pot===0)thing(S,'pot');if(S.fire&&S.out%S.fire===0)thing(S,'fire');if(S.out%9===5)thing(S,(S.w>1||S.boss||!S.lv?['wide','slow','heart','heli']:['wide','slow','heart'])[Math.floor(rnd(S)()*(S.w>1||S.boss||!S.lv?4:3))]);}else S.ns=.12;}
  if(S.boss){var B=S.boss;B.t+=dt;B.hit=Math.max(0,B.hit-rd);B.x=560+Math.sin(B.t*.6)*110;B.y=690+Math.sin(B.t*1.3)*18;if((B.next-=dt)<=0)B.next=thing(S,'water')?S.water:.2;S.sh.forEach(function(q){q.t+=rd/.55;if(q.t>=1&&!q.d){q.d=1;B.hp--;B.hit=.5;S.score+=250;S.ev.push({k:'splash',x:B.x,y:B.y});}});S.sh=S.sh.filter(function(q){return!q.d;});}
- var hw=S.co?S.hw:S.wide>0?HALF*1.6:HALF,half=hw<44?-1:hw+16;
+ var hw=S.co?S.hw:(S.wide>0?HALF*1.6:HALF)*(S.small?.66:1),half=hw<44?-1:hw+16;
  S.ps.forEach(function(p){
   if(p.st==='wait'){if(S.t>=p.t0){p.st='fly';S.ev.push({k:'jump',id:p.id});}else return;}
   if(p.st==='cry'){p.ct+=dt;if(p.ct>2.2)p.x+=210*dt;if(p.x>W+80)p.st='gone';return;}
-  if(p.st==='lift'){p.ct+=rd;p.y=p.ct*p.ct*330;p.x+=60*rd;if(p.ct>1.7){p.st='gone';S.saved++;S.ev.push({k:'saved',x:AMB,n:p.k});}return;}
+  if(p.st==='lift'){p.ct+=rd;p.y=p.ct*p.ct*330;p.x+=60*rd;if(p.ct>1.7){p.st='gone';S.saved++;S.ev.push({k:'saved',x:AMB,n:p.k,id:p.id});}return;}
   if(p.st!=='fly')return;var q=p.a[p.i];
-  while(p.st==='fly'&&S.t>=q.t1){if(q.amb){p.st='gone';S.saved++;S.score+=100;S.ev.push({k:'saved',x:AMB,n:p.k});break;}
+  while(p.st==='fly'&&S.t>=q.t1){if(q.amb){p.st='gone';S.saved++;S.score+=100;S.ev.push({k:'saved',x:AMB,n:p.k,id:p.id});break;}
    var off=Math.abs(q.x1-S.x);p.x=q.x1;p.y=0;
    if(off<=half&&S.broke<=0){var pf=off<26;S.hop=1;if(pf){S.combo++;S.perf++;S.best=Math.max(S.best,S.combo);S.score+=10+Math.min(10,S.combo)*5;}else{S.combo=0;S.score+=10;}S.ev.push({k:'bounce',x:q.x1,pf:pf,c:S.combo,n:p.k,id:p.id});p.i++;q=p.a[p.i];}
-   else if(S.net>0){S.net--;p.st='lift';p.ct=0;S.ev.push({k:'lift',x:q.x1});var r2=lands(p.a.slice(p.i+1));S.land=S.land.filter(function(l){return!r2.some(function(z){return z.t===l.t&&z.x===l.x;});});}
+   else if(S.net>0){S.net--;p.st='lift';p.ct=0;S.ev.push({k:'lift',x:q.x1,id:p.id});var r2=lands(p.a.slice(p.i+1));S.land=S.land.filter(function(l){return!r2.some(function(z){return z.t===l.t&&z.x===l.x;});});}
    else{p.st='cry';p.ct=0;S.lost++;S.combo=0;S.hearts--;S.ev.push({k:'fall',x:q.x1,id:p.id});var rest=lands(p.a.slice(p.i+1));S.land=S.land.filter(function(l){return!rest.some(function(z){return z.t===l.t&&z.x===l.x;});});}}
   if(p.st==='fly'){var o=pos(p.a[p.i],S.t);p.x=o.x;p.y=o.y;p.rot=p.a[p.i].glide?Math.sin(S.t*3)*.2:(p.k==='fat'?3.2:p.k==='gran'?1.1:p.k==='cat'?6.5:5.2)*(S.t-p.t0);}});
  S.ob.forEach(function(o){if(o.done)return;var k=(S.t-o.t0)/(o.tl-o.t0);if(k<0)return;o.y=o.k==='pot'?760*(1-k*k):o.k==='fire'?690*(1-k*k):760*(1-k);o.cx=o.x0+(o.x-o.x0)*Math.min(1,k*1.25);if(k>=1){o.y=0;o.done=1;var on=Math.abs(o.x-S.x)<=(bad(o.k)?hw:half+20);
@@ -287,9 +760,41 @@ function step(S,dt){if(S.over)return;var rd=dt;S.slow=Math.max(0,S.slow-rd);S.wi
    else if(on){if(o.k==='heart')S.hearts=Math.min(S.d.h+1,S.hearts+1);else if(o.k==='heli')S.net=1;else S[o.k]=o.k==='wide'?9:6;S.ev.push({k:'gift',g:o.k,x:o.x});}else S.ev.push({k:'nogift',x:o.x});}});
  S.ps=S.ps.filter(function(p){return p.st!=='gone';});S.ob=S.ob.filter(function(o){return!o.done;});S.land=S.land.filter(function(l){return l.t>S.t-.4;});
  if(S.hearts<=0)S.over=-1;else if(S.boss&&S.boss.hp<=0)S.over=1;else if(S.out>=S.n&&!S.ps.some(function(p){return p.st!=='cry';}))S.over=1;}
+function mate(S,m,dt){var L=null;S.land.forEach(function(l){if(l.t>S.t&&(!L||l.t<L.t))L=l;});m.x=m.x==null?S.tr:m.x;m.w=(m.w||0)-dt;if(L){var key=L.t+'_'+L.x;if(key!==m.k){m.k=key;m.w=.12+Math.random()*.14;m.a=L.x+128+(Math.random()-.5)*44;m.n=L;}
+  var p=null,i;for(i=0;i<S.ob.length;i++)if(bad(S.ob[i].k)&&S.ob[i].tl-S.t<.5)p=S.ob[i];var a=m.a-S.off;if(p&&L.t>p.tl&&a>p.x-20&&S.tl<p.x)a=p.x-34;if(m.w<=0)m.x+=Math.max(-1500*dt,Math.min(1500*dt,a-m.x));}S.tr=Math.max(120,Math.min(870,m.x));return L;}
+/* everything that matters, without the events: for two phones that run the same world */
+function snap(S){var ev=S.ev;S.ev=[];var s=JSON.stringify(S);S.ev=ev;return s;}
+function restore(S,s){var o=JSON.parse(s),k;for(k in S)if(!(k in o))delete S[k];for(k in o)S[k]=o[k];}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return h>>>0;}
 function stars(S){return S.over<=0?0:S.lost===0?3:S.lost===1?2:1;}
-window.RNE={LV:LV,BOSS:BOSS,ORDER:ORDER,lvl:lvl,world:world,DF:DF,FL:FL,W:W,AMB:AMB,HALF:HALF,make:make,step:step,stars:stars,pos:pos,rng:rng};
+window.RNE={mate:mate,snap:snap,restore:restore,hash:hash,LV:LV,BOSS:BOSS,ORDER:ORDER,lvl:lvl,world:world,DF:DF,FL:FL,W:W,AMB:AMB,HALF:HALF,make:make,step:step,stars:stars,pos:pos,rng:rng};
 })();
+/* Two phones, one world. Both run the same engine; only finger positions travel.
+   Our own firefighter answers at once. The friend's finger arrives late, so it is guessed (it stays where it was);
+   when the truth differs we go back to that frame and play forward again. */
+(function(root){
+var E=root.RNE,MAX=110,LAG=1;
+function enc(a){var o=[],p=0,i=0,n,d;while(i<a.length){d=a[i]-p;n=1;while(i+n<a.length&&a[i+n]===a[i]+0&&d===0)n++;o.push(d.toString(36)+(n>1?'*'+n:''));p=a[i];i+=n;}return o.join(',');}
+function dec(s){if(!s)return[];var a=[],p=0;String(s).split(',').forEach(function(q){var z=q.split('*'),d=parseInt(z[0],36)||0,n=Math.min(400,+z[1]||1);while(n-->0){p+=d;a.push(Math.max(0,Math.min(900,p)));}});return a.slice(0,400);}
+function create(S,me,f0){f0=f0||0;var him=1-me,f=f0,inp=[{},{}],used={},snaps={},hash={},mine=f0+LAG,rn=f0+LAG,ack=f0,back=1e9,adv=0,his=0,theirs=null,evs=[],seen={},over=-1,pr=f0,pi=f0,i;
+ for(i=f0;i<f0+LAG;i++){inp[0][i]=Math.round(S.tl);inp[1][i]=Math.round(S.tr);}
+ function guess(g){return g<rn?inp[him][g]:inp[him][rn-1];}
+ function key(e,g){return e.k+':'+(e.id||0)+':'+Math.round(e.x||0)+':'+(e.id?0:Math.floor(g/50));}
+ function play(g){var v=guess(g),w=inp[me][g];used[g]=v;S.tl=me===0?w:v;S.tr=me===0?v:w;E.step(S,1/60);for(var k=0;k<S.ev.length;k++){var e=S.ev[k],q=key(e,g);if(e.k==='fall'||e.k==='broke'){hold.push({e:e,f:g,q:q});}else if(!seen[q]){seen[q]=g;evs.push(e);}}S.ev.length=0;if(S.over&&over<0)over=g+1;}
+ var hold=[];
+ function fix(){if(back>=f){back=1e9;return;}var g=back;back=1e9;if(over>g)over=-1;hold=hold.filter(function(h){return h.f<g;});E.restore(S,snaps[g]);for(;g<f;g++){snaps[g]=E.snap(S);play(g);}A.fixes++;}
+ function prune(){var c=Math.min(rn,f),k;for(k=pr;k<c;k++){if(k%60===0&&snaps[k])hash[k]=E.hash(snaps[k]);if(k<c-2)delete snaps[k];}pr=Math.max(f0,c-2);var b=Math.min(c,ack)-5;for(k=pi;k<b;k++){delete inp[0][k];delete inp[1][k];delete used[k];}pi=Math.max(pi,b);delete hash[pr-pr%60-900];}
+ var A={S:S,me:me,fixes:0,get f(){return f;},get known(){return rn;},get late(){return f-rn;},
+  tick:function(v){fix();if(f-rn>=MAX)return false;v=Math.round(v);while(mine<=f+LAG)inp[me][mine++]=v;snaps[f]=E.snap(S);play(f);f++;prune();return true;},
+  ahead:function(){return(adv-his)/2;},
+  msg:function(){var a=[],b=Math.max(ack,f0),g;for(g=b;g<mine&&a.length<260;g++)a.push(inp[me][g]);var m={b:b,s:enc(a),n:rn,a:Math.round((f-rn)*10)/10},c=Math.floor((Math.min(rn,f)-1)/60)*60;if(hash[c]!=null){m.c=c;m.h=hash[c];}return m;},
+  recv:function(m){var a=dec(m.s),g=m.b|0,k;if(m.n>ack)ack=m.n;his=+m.a||0;for(k=0;k<a.length;k++,g++){if(g!==rn)continue;inp[him][g]=a[k];rn++;if(g<f&&used[g]!==a[k]&&g<back)back=g;}for(k=rn;k<f;k++)if(used[k]!==inp[him][rn-1]){if(k<back)back=k;break;}adv=f-rn;if(m.c!=null)theirs={c:m.c,h:m.h};},
+  done:function(){fix();return over>=0&&rn>=over;},apart:function(){var t=theirs;if(!t||hash[t.c]==null)return false;theirs=null;return hash[t.c]!==t.h;},
+  events:function(){fix();hold=hold.filter(function(h){if(h.f>=rn)return true;if(!seen[h.q]){seen[h.q]=1;evs.push(h.e);}return false;});var e=evs;evs=[];return e;},
+  sure:function(){fix();var g=Math.min(rn,f);return{f:g,st:g===f?E.snap(S):snaps[g]||E.snap(S)};}};
+ return A;}
+root.RNB={create:create,enc:enc,dec:dec};
+})(window);
 /* RescueNest drawings: everything in code */
 (function(){
 var E=window.RNE,TAU=Math.PI*2,O='#2a1a2e',SK=['#ffd9b8','#f2bd8f','#c98a5c','#8f5b3a','#ffe6cf'],CO=['#4fb3ff','#ff86b3','#ffc93f','#7ed67a','#b58cff','#ff9a56'];
@@ -298,7 +803,8 @@ function rr(g,x,y,w,h,r){r=Math.min(r,w/2,h/2);g.beginPath();g.moveTo(x+r,y);g.a
 function el(g,x,y,a,b,t){g.beginPath();g.ellipse(x,y,a,b==null?a:b,t||0,0,TAU);}
 function fs(g,f,s,w){if(f){g.fillStyle=f;g.fill();}if(s){g.strokeStyle=s;g.lineWidth=w||3;g.stroke();}}
 function ln(g,p,c,w){g.beginPath();g.moveTo(p[0],p[1]);for(var i=2;i<p.length;i+=2)g.lineTo(p[i],p[i+1]);g.strokeStyle=c;g.lineWidth=w;g.lineCap=g.lineJoin='round';g.stroke();}
-function txt(g,s,x,y,z,c,o){g.font='900 '+z+'px system-ui,"Segoe UI",Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.direction=document.documentElement.dir||'ltr';if(o){g.strokeStyle=o;g.lineWidth=z*.24;g.lineJoin='round';g.strokeText(s,x,y);}g.fillStyle=c;g.fillText(s,x,y);}
+var MIR=false;function txt(g,s,x,y,z,c,o){if(MIR){g.save();g.translate(x,y);g.scale(-1,1);txt_(g,s,0,0,z,c,o);g.restore();}else txt_(g,s,x,y,z,c,o);}
+function txt_(g,s,x,y,z,c,o){g.font='900 '+z+'px system-ui,"Segoe UI",Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.direction=document.documentElement.dir||'ltr';if(o){g.strokeStyle=o;g.lineWidth=z*.24;g.lineJoin='round';g.strokeText(s,x,y);}g.fillStyle=c;g.fillText(s,x,y);}
 /* baby around its centre, about 96 units tall. mood: joy, scared, cry, sit */
 function baby(g,k,sk,co,mood,t){var c=SK[sk],b=CO[co],fat=k==='fat',w=Math.sin(t*16)*7;g.save();if(fat)g.scale(1.32,1.22);
  var up=mood==='sit'||mood==='cry'?0:1;
@@ -408,18 +914,18 @@ function draw(cv,S,V,dt){var f=fit(cv),g=f.g,W=f.W,H=f.H,v=view(f),s=v.s;V.v=v;V
  // landing hints for the next one
  if(V.hint){var L=S.land.filter(function(l){return l.t>S.t;}).sort(function(a,b){return a.t-b.t;})[0];if(L){var u=Math.max(0,1-(L.t-S.t)/1.6);g.globalAlpha=.25+u*.5;el(g,L.x,4,34,9);fs(g,0,'#fff',5);g.globalAlpha=1;}}
  S.ps.forEach(function(p){if(p.st==='cry')el(g,p.x,6,56,10),fs(g,'rgba(0,0,0,.2)');});
- tramp(g,S.x,S.co?S.hw:S.wide>0?E.HALF*1.6:E.HALF,S.co&&S.hw<44?1.15-S.hw/60+.5:S.hop,S.broke>0,Math.abs(S.vx)>40,t,V.sad>0||S.broke>0,S.wide>0);if(V.sad>0)V.sad-=dt;
+ tramp(g,S.x,S.co?S.hw:S.wide>0?E.HALF*1.6:E.HALF,S.co&&S.hw<44?1.15-S.hw/60+.5:S.hop,S.broke>0,Math.abs(S.vx)>40,t,V.sad>0||S.broke>0,S.wide>0);if(V.sad>0)V.sad-=dt;if(V.names||V.say){var hh=(S.co?S.hw:E.HALF)+40;[-1,1].forEach(function(d,i){if(V.names&&V.names[i])txt(g,V.names[i],S.x+d*hh,-158,25,'#fff',O);});if(V.me>=0){g.beginPath();g.moveTo(S.x+(V.me?hh:-hh)-13,-176);g.lineTo(S.x+(V.me?hh:-hh)+13,-176);g.lineTo(S.x+(V.me?hh:-hh),-156);g.closePath();fs(g,'#5be39b',O,3);}if(V.say){V.say.t+=dt;if(V.say.t>1.5)V.say=null;else{g.font='900 32px system-ui,Arial,sans-serif';var bw=g.measureText(V.say.s).width+36,bx=Math.max(bw/2+110,Math.min(890-bw/2,S.x+hh+10));g.beginPath();g.moveTo(S.x+hh-10,-192);g.lineTo(S.x+hh+14,-192);g.lineTo(S.x+hh,-172);fs(g,'#fff',O,3.5);rr(g,bx-bw/2,-244,bw,54,18);fs(g,'#fff',O,3.5);txt(g,V.say.s,bx,-216,32,'#2a1a2e');}}}
  S.ps.forEach(function(p){if(p.st==='wait'){if(S.t>p.t0-.55){g.save();g.beginPath();g.rect(70,-p.y-118,68,92);g.clip();g.translate(104,-p.y-52);who(g,p,'scared',t,S.w);g.restore();}return;}
   if(p.st==='cry'){var laundry=p.ct<2.2;if(laundry){[-46,-20,8,36,56].forEach(function(x,i){el(g,p.x+x-4,-10-(i%2)*8,27,17,i);fs(g,['#8fd0ff','#ffd97a','#ff9dbd','#b8e6a0','#d8c2ff'][i],O,3.5);});g.save();g.translate(p.x,-62);who(g,p,'cry',t,S.w);g.restore();}else{g.save();g.translate(p.x,-40-Math.abs(Math.sin(t*12))*6);g.rotate(.9);who(g,p,'cry',t,S.w);g.restore();}return;}
   if(p.st==='lift'){g.save();g.translate(p.x,Y(p.y)-30);ln(g,[0,-40,0,-150],O,4);who(g,p,'joy',t,S.w);g.translate(0,-195);heli(g,t);g.restore();return;}
   g.save();g.translate(p.x,Y(p.y)-(p.a[p.i].glide?40:34));var gl=p.a[p.i].glide;if(gl){g.rotate(p.rot);brolly(g,p.co,t);}else g.rotate(p.rot);who(g,p,p.i===0&&!gl?'scared':'joy',t,S.w);g.restore();});
  S.ob.forEach(function(o){if(S.t<o.t0)return;g.save();g.translate(o.cx,Y(o.y)-28);if(o.k==='pot'||o.k==='fire'){g.save();g.translate(o.x-o.cx,o.y+28+62);el(g,0,0,40,9);fs(g,'rgba(200,20,20,.35)','#ff4040',4);g.restore();if(o.k==='fire'){if(S.w===5)meteor(g,t);else fball(g,t);}else pot(g,t);}else if(o.k==='water')wball(g,t);else gift(g,o.k,t);g.restore();});
  V.fx=V.fx.filter(function(e){e.t+=dt;return e.t<e.d;});V.fx.forEach(function(e){var q=e.t/e.d;g.save();g.translate(e.x,e.y||-90);g.globalAlpha=1-q*q;if(e.k==='star'){for(var i=0;i<8;i++){var a=i*TAU/8;el(g,Math.cos(a)*q*80,Math.sin(a)*q*45,7*(1-q)+2);fs(g,e.c||'#ffe14d',O,2);}}else if(e.k==='txt')txt(g,e.s,0,-q*90,e.z||46,e.c||'#fff',O);else if(e.k==='bits'){for(i=0;i<9;i++){g.save();g.translate((i-4)*q*32,-Math.sin(q*Math.PI)*(50+i%3*26)+q*70);g.rotate(q*8+i);g.fillStyle=i%2?'#c8623a':'#3f9a4a';g.fillRect(-8,-6,16,12);g.restore();}}else if(e.k==='drops'){for(i=0;i<14;i++){var an=i*TAU/14;el(g,Math.cos(an)*q*130,Math.sin(an)*q*110+q*q*60,9*(1-q)+2);fs(g,'#7fd0ff',O,2);}}else if(e.k==='heart')heart(g,0,-q*80,22);g.restore();});
- g.restore();if(S.wind){g.save();g.strokeStyle='rgba(255,255,255,.28)';g.lineWidth=3*s;g.lineCap='round';for(i=0;i<12;i++){var wx=((i*.137+t*(.22+i%3*.06))%1.2-.1)*W,wy2=v.gy*(.08+(i*.283%1)*.8);g.beginPath();g.moveTo(wx,wy2);g.quadraticCurveTo(wx+38*s,wy2-13*s,wx+76*s,wy2);g.quadraticCurveTo(wx+100*s,wy2+9*s,wx+118*s,wy2-4*s);g.stroke();}g.restore();}if(S.slow>0){g.fillStyle='rgba(90,170,255,.14)';g.fillRect(0,0,W,H);}}
+ g.restore();if(S.wind){g.save();g.strokeStyle='rgba(255,255,255,.28)';g.lineWidth=3*s;g.lineCap='round';for(i=0;i<12;i++){var wx=((i*.137+t*(.22+i%3*.06))%1.2-.1)*W,wy2=v.gy*(.08+(i*.283%1)*.8);g.beginPath();g.moveTo(wx,wy2);g.quadraticCurveTo(wx+38*s,wy2-13*s,wx+76*s,wy2);g.quadraticCurveTo(wx+100*s,wy2+9*s,wx+118*s,wy2-4*s);g.stroke();}g.restore();}if(V.dark){var cx=v.ox+S.x*s,cy=v.gy-190*s,q=g.createRadialGradient(cx,cy,150*s,cx,cy,370*s);q.addColorStop(0,'rgba(5,4,16,0)');q.addColorStop(1,'rgba(5,4,16,.96)');g.fillStyle=q;g.fillRect(-20,-20,W+40,H+40);}if(S.slow>0){g.fillStyle='rgba(90,170,255,.14)';g.fillRect(0,0,W,H);}}
 function mk(){return{t:0,sh:0,fx:[],warn:[0,0,0],pop:0,sad:0,hint:true};}
 function toX(V,px){return(px-V.v.ox)/V.v.s;}
 function pic(cv,k){var f=fit(cv),g=f.g,s=Math.min(f.W,f.H)/150;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,f.W,f.H);g.translate(f.W/2,f.H/2+(k==='umb'?34:4)*s);g.scale(s,s);if(k==='pot')pot(g,0);else if(k==='fire')fball(g,0);else if(k==='water')wball(g,0);else if(k==='cat')cat(g,0,'joy',0);else if(k==='peng')peng(g,1,'joy',0);else if(k==='alien')alien(g,0,'joy',0);else if(k==='meteor')meteor(g,0);else if(k==='space')who(g,{k:'baby',sk:0,co:0,id:1},'joy',0,5);else if(k==='wave'){[-26,10,46].forEach(function(y,i){g.beginPath();g.moveTo(-60,y);g.quadraticCurveTo(-38,y-34,-15,y);g.quadraticCurveTo(8,y+22,28,y);g.quadraticCurveTo(46,y-26,62,y-4);g.strokeStyle=['#5fc3ff','#3f9be0','#2f78bf'][i];g.lineWidth=11;g.lineCap='round';g.stroke();});}else if(k==='two'){g.scale(.5,.5);g.translate(0,70);tramp(g,0,92,0,false,false,0,false,false);ln(g,[-100,-150,-150,-150],'#5be39b',12);ln(g,[-128,-172,-150,-150,-128,-128],'#5be39b',12);ln(g,[100,-150,150,-150],'#ffd34d',12);ln(g,[128,-172,150,-150,128,-128],'#ffd34d',12);}else if(k==='gran')gran(g,1,'joy',0);else if(k==='wind'){g.translate(-6,20);[-34,0,34].forEach(function(y,i){g.beginPath();g.moveTo(-58+i*8,y);g.lineTo(34,y);g.arc(34,y-14,14,Math.PI/2,-Math.PI*.8,true);g.strokeStyle='#9fe0ff';g.lineWidth=9;g.lineCap='round';g.stroke();});}else if(/^b[1-5]$/.test(k)){g.scale(.62,.62);boss(g,+k[1],.4,0,0);}else if(k==='wide'||k==='slow'||k==='heart'||k==='heli'){g.translate(0,14);gift(g,k,0);}else if(k==='team'){g.scale(.62,.62);g.translate(0,62);tramp(g,0,62,0,false,false,0,false,false);}else if(k==='amb'){g.scale(.66,.66);g.translate(0,58);amb(g,.5,0);}else if(k==='twin'){g.save();g.translate(-32,8);g.scale(.8,.8);baby(g,k,0,1,'joy',0);g.restore();g.translate(32,-6);g.scale(.8,.8);baby(g,k,0,1,'joy',1);}else{if(k==='umb'){g.scale(.78,.78);brolly(g,2,0);}baby(g,k,k==='fat'?1:0,k==='fat'?3:0,'joy',0);}}
-window.RNR={boss:boss,fit:fit,draw:draw,make:mk,toX:toX,pic:pic,baby:baby,tramp:tramp,amb:amb,flame:flame,man:man,brolly:brolly,scene:scene,txt:txt};
+window.RNR={mir:function(v){MIR=!!v;},boss:boss,fit:fit,draw:draw,make:mk,toX:toX,pic:pic,baby:baby,tramp:tramp,amb:amb,flame:flame,man:man,brolly:brolly,scene:scene,txt:txt};
 })();
 var LANG=(function(){var N=['he','en','ru','es','ar'],o={},X={
 dir:['rtl','ltr','ltr','ltr','rtl'],
@@ -450,10 +956,11 @@ s_name:['שם','Name','Имя','Nombre','الاسم'],s_lang:['שפה','Language
 a_dev:['פותח','Developer','Разработчик','Desarrollador','المطوّر'],a_plat:['פלטפורמה','Platform','Платформа','Plataforma','المنصة'],a_store:['אחסון','Storage','Хранение','Almacenamiento','التخزين'],a_store_v:['על המכשיר בלבד','On this device only','Только на устройстве','Solo en el dispositivo','على الجهاز فقط'],a_lic:['רישיון','Licence','Лицензия','Licencia','الترخيص'],a_cred:['קרדיט','Credits','Авторы','Créditos','الشكر'],a_insp:['הציורים, הצלילים והמוזיקה נוצרו ל־RescueNest. בהשראת משחקי הכבאים והטרמפולינה של שנות השמונים. אין קשר בין המשחק לבין יוצריהם.','Drawings, sounds and music were made for RescueNest. Inspired by the firefighters-and-trampoline games of the 1980s; not connected to their makers.','Рисунки, звуки и музыка созданы для RescueNest. Вдохновлено играми 80-х о пожарных с батутом; с их авторами игра не связана.','Dibujos, sonidos y música hechos para RescueNest. Inspirado en los juegos de bomberos y cama elástica de los 80; sin relación con sus creadores.','الرسوم والأصوات والموسيقى صُنعت لـ RescueNest. مستوحاة من ألعاب رجال الإطفاء والترامبولين في الثمانينيات، ولا علاقة لها بصانعيها.'],
 a_share:['לשתף את המשחק','Share the game','Поделиться игрой','Compartir el juego','مشاركة اللعبة'],a_shop:['חנות AppNest','AppNest store','Магазин AppNest','Tienda AppNest','متجر AppNest'],a_fb:['לשלוח משוב','Send feedback','Отправить отзыв','Enviar opinión','إرسال ملاحظات'],a_priv:['מדיניות פרטיות','Privacy policy','Конфиденциальность','Privacidad','سياسة الخصوصية'],sh_text:['בואו להציל תינוקות ב־RescueNest!','Come and save the babies in RescueNest!','Спасайте малышей в RescueNest!','¡Ven a salvar bebés en RescueNest!','تعال لإنقاذ الأطفال في RescueNest!'],sh_best:['הצלתי {n} ברצף ב־RescueNest. מי עובר אותי?','I saved {n} in RescueNest. Can you beat me?','Я спас {n} в RescueNest. Кто больше?','Salvé a {n} en RescueNest. ¿Me ganas?','أنقذتُ {n} في RescueNest. من يتفوّق عليّ؟'],copied:['הועתק','Copied','Скопировано','Copiado','تم النسخ'],share:['לשתף','Share','Поделиться','Compartir','مشاركة']};
 N.forEach(function(l,i){o[l]={};for(var k in X)o[l][k]=X[k][i];});return o;})();
+(function(){var X={"on_host": ["פתח חדר", "Open a room", "Создать комнату", "Abrir sala", "افتح غرفة"], "on_join": ["יש לך קוד? הצטרף", "Got a code? Join", "Есть код? Войти", "¿Tienes código? Únete", "لديك رمز؟ انضم"], "on_enter": ["קוד", "Code", "Код", "Código", "الرمز"], "on_code": ["קוד החדר", "Room code", "Код комнаты", "Código de sala", "رمز الغرفة"], "on_invite": ["הזמן בוואטסאפ", "Invite on WhatsApp", "Пригласить в WhatsApp", "Invitar por WhatsApp", "ادعُ عبر واتساب"], "on_copy": ["העתק קישור", "Copy link", "Копировать ссылку", "Copiar enlace", "انسخ الرابط"], "on_copied": ["הקישור הועתק", "Link copied", "Ссылка скопирована", "Enlace copiado", "تم نسخ الرابط"], "on_waiting": ["מחכה שהחבר יצטרף…", "Waiting for your friend…", "Ждём друга…", "Esperando a tu amigo…", "بانتظار صديقك…"], "on_connecting": ["מתחבר…", "Connecting…", "Подключение…", "Conectando…", "جارٍ الاتصال…"], "on_open": ["מחוברים!", "Connected!", "Подключено!", "¡Conectados!", "متصلان!"], "on_reconn": ["מתחבר מחדש…", "Reconnecting…", "Переподключение…", "Reconectando…", "إعادة الاتصال…"], "on_wait_host": ["מחכים שהמארח יתחיל", "Waiting for the host to start", "Ждём, пока хозяин начнёт", "Esperando a que el anfitrión empiece", "بانتظار أن يبدأ المضيف"], "on_leave": ["עזוב את החדר", "Leave room", "Выйти из комнаты", "Salir de la sala", "غادر الغرفة"], "on_back_room": ["חזרה לחדר", "Back to the room", "Назад в комнату", "Volver a la sala", "العودة إلى الغرفة"], "seat_host": ["מארח", "Host", "Хозяин", "Anfitrión", "المضيف"], "seat_guest": ["אורח", "Guest", "Гость", "Invitado", "الضيف"], "seat_empty": ["מקום פנוי", "Free seat", "Свободно", "Libre", "مقعد فارغ"], "on_notfound": ["החדר לא נמצא — בדוק את הקוד", "Room not found — check the code", "Комната не найдена — проверь код", "Sala no encontrada — revisa el código", "الغرفة غير موجودة — تحقق من الرمز"], "on_full": ["החדר מלא", "The room is full", "Комната заполнена", "La sala está llena", "الغرفة ممتلئة"], "on_err": ["החיבור נכשל — נסה שוב", "Connection failed — try again", "Не удалось подключиться — попробуй ещё", "Falló la conexión — inténtalo de nuevo", "فشل الاتصال — حاول مجددًا"], "v_open": ["מיקרופון פתוח", "Open mic", "Открытый микрофон", "Micro abierto", "ميكروفون مفتوح"], "v_msg": ["דברו עם החבר", "Talk to your friend", "Сказать другу", "Habla con tu amigo", "تحدّث مع صديقك"], "v_talking": ["{n} מדבר", "{n} is talking", "{n} говорит", "{n} está hablando", "{n} يتحدث"], "v_tap": ["הקש כדי לשמוע", "Tap to listen", "Нажми, чтобы услышать", "Toca para escuchar", "اضغط للاستماع"], "v_denied": ["אין גישה למיקרופון", "No microphone access", "Нет доступа к микрофону", "Sin acceso al micrófono", "لا يوجد إذن للميكروفون"], "v_privacy": ["הקול עובר ישירות בין הטלפונים ולא נשמר", "Voice goes directly between the phones and is not saved", "Голос идёт напрямую между телефонами и не сохраняется", "La voz va directa entre los teléfonos y no se guarda", "الصوت ينتقل مباشرة بين الهاتفين ولا يُحفظ"], "on_ver": ["לחבר יש גרסה אחרת של המשחק — כדאי לעדכן", "Your friend has another game version — worth updating", "У друга другая версия игры — стоит обновить", "Tu amigo tiene otra versión del juego — conviene actualizar", "لدى صديقك إصدار آخر من اللعبة — يُفضّل التحديث"], "on_lost": ["החיבור עם החבר נותק… מחכים", "Lost connection with your friend… waiting", "Связь с другом потеряна… ждём", "Se perdió la conexión con tu amigo… esperando", "انقطع الاتصال بصديقك… بانتظار"], "friend": ["חבר", "Friend", "Друг", "Amigo", "صديق"], "on_left": ["החבר יצא מהמשחק", "Your friend left the game", "Друг вышел из игры", "Tu amigo salió de la partida", "غادر صديقك اللعبة"], "on_keep": ["אחרי ששלחת את ההזמנה חזור לכאן. החבר מתחבר כשהמשחק פתוח אצלך על המסך.", "After sending the invite, come back here. Your friend connects while the game is on your screen.", "Отправив приглашение, вернись сюда. Друг подключится, пока игра открыта на твоём экране.", "Tras enviar la invitación, vuelve aquí. Tu amigo se conecta con el juego abierto en tu pantalla.", "بعد إرسال الدعوة ارجع إلى هنا. يتصل صديقك عندما تكون اللعبة مفتوحة على شاشتك."], "on_search": ["מחפשים את החדר… בדוק שהקוד נכון, ובקש מהחבר שהמשחק יהיה פתוח אצלו על המסך. נתחבר לבד.", "Looking for the room… Check the code, and ask your friend to have the game open on the screen. We’ll connect by ourselves.", "Ищем комнату… Проверь код и попроси друга открыть игру на экране. Подключимся сами.", "Buscando la sala… Revisa el código y pide a tu amigo que tenga el juego abierto en pantalla. Nos conectaremos solos.", "نبحث عن الغرفة… تحقق من الرمز واطلب من صديقك فتح اللعبة على الشاشة. سنتصل تلقائيًا."], "on_slow": ["החדר נמצא, אבל הרשת לא נותנת לטלפונים להתחבר ישירות. נסו ששניכם תהיו על Wi-Fi.", "The room was found, but the network blocks a direct connection. Try with both phones on Wi-Fi.", "Комната найдена, но сеть не даёт соединиться напрямую. Попробуйте оба через Wi-Fi.", "La sala existe, pero la red impide la conexión directa. Probad los dos con Wi-Fi.", "وُجدت الغرفة لكن الشبكة تمنع الاتصال المباشر. جرّبا كلاكما عبر Wi-Fi."], "on_net": ["אין כרגע קשר לשרת החיבור. ממשיכים לנסות…", "Can’t reach the connection server right now. Still trying…", "Нет связи с сервером. Пробуем ещё…", "No hay conexión con el servidor. Seguimos intentando…", "لا اتصال بالخادم الآن. نواصل المحاولة…"], "on_relay": ["מחוברים דרך שרת ביניים, כי הרשת לא מאפשרת חיבור ישיר", "Connected through a relay server, because the network does not allow a direct link", "Соединение через промежуточный сервер: сеть не даёт прямую связь", "Conectados por un servidor intermedio: la red no permite la conexión directa", "متصلان عبر خادم وسيط لأن الشبكة لا تسمح باتصال مباشر"], "v_relay": ["בחיבור הזה הקול עובד כמו ווקי-טוקי: לחץ, דבר ושחרר, והחבר ישמע מיד אחרי", "On this connection voice works like a walkie-talkie: hold, talk, let go, and your friend hears it right after", "Здесь голос как рация: удерживай, говори, отпусти, и друг сразу услышит", "En esta conexión la voz va como un walkie-talkie: mantén, habla y suelta, y tu amigo lo oye enseguida", "في هذا الاتصال يعمل الصوت كجهاز لاسلكي: اضغط وتحدث ثم اترك، فيسمعك صديقك بعدها"], "v_rec": ["מקליט… שחררו כדי לשלוח", "Recording… let go to send", "Запись… отпусти, чтобы отправить", "Grabando… suelta para enviar", "جارٍ التسجيل… ارفع إصبعك للإرسال"], "v_rec2": ["מקליט… הקישו שוב על 🎙 כדי לשלוח", "Recording… tap 🎙 again to send", "Запись… нажми 🎙 ещё раз, чтобы отправить", "Grabando… toca 🎙 otra vez para enviar", "جارٍ التسجيل… انقر 🎙 مرة أخرى للإرسال"], "v_sending": ["שולח את הקול…", "Sending your voice…", "Отправка голоса…", "Enviando tu voz…", "جارٍ إرسال صوتك…"], "v_heard": ["{n} שומע אותך", "{n} hears you", "{n} тебя слышит", "{n} te oye", "{n} يسمعك"], "v_low": ["הקול הגיע, אבל כמעט לא שומעים. דברו קרוב יותר לטלפון", "It arrived but is almost silent. Speak closer to the phone", "Дошло, но почти не слышно. Говори ближе к телефону", "Llegó, pero casi no se oye. Habla más cerca del móvil", "وصل الصوت لكنه شبه صامت. تحدث أقرب إلى الهاتف"], "v_wait": ["הקול הגיע. {n} צריך להקיש על המסך כדי לשמוע", "It arrived. {n} has to tap the screen to hear it", "Дошло. {n}: нужно коснуться экрана, чтобы услышать", "Llegó. {n} debe tocar la pantalla para oírlo", "وصل الصوت. على {n} لمس الشاشة لسماعه"], "v_fail": ["הקול לא הגיע. נסו שוב", "Your voice did not get through. Try again", "Голос не дошёл. Попробуй ещё раз", "Tu voz no llegó. Inténtalo de nuevo", "لم يصل صوتك. حاول مرة أخرى"], "v_how": ["לחיצה ארוכה: דברו ושחררו. הקשה קצרה: מתחילים להקליט, והקשה נוספת שולחת.", "Hold, talk and let go. Or tap to start recording and tap again to send.", "Удерживай, говори и отпусти. Или нажми для записи и ещё раз для отправки.", "Mantén, habla y suelta. O toca para grabar y toca otra vez para enviar.", "اضغط مطولًا وتحدث ثم ارفع إصبعك. أو انقر للتسجيل ثم انقر للإرسال."], "daily": ["אתגר יומי", "Daily challenge", "Испытание дня", "Reto diario", "تحدي اليوم"], "awards": ["הישגים", "Achievements", "Достижения", "Logros", "الإنجازات"], "streak": ["רצף ימים: {n}", "Day streak: {n}", "Дней подряд: {n}", "Días seguidos: {n}", "أيام متتالية: {n}"], "d_done": ["כבר הצלחת היום", "Already done today", "Сегодня уже пройдено", "Ya superado hoy", "أنجزته اليوم"], "d_win": ["הצלחת את האתגר!", "Challenge complete!", "Испытание пройдено!", "¡Reto superado!", "أنجزت التحدي!"], "d_tom": ["מחר מחכה אתגר חדש", "A new challenge awaits tomorrow", "Завтра будет новое испытание", "Mañana habrá un reto nuevo", "تحدٍّ جديد ينتظرك غدًا"], "d_share": ["לאתגר חבר", "Challenge a friend", "Бросить вызов другу", "Retar a un amigo", "تحدَّ صديقًا"], "d_dare": ["מצליחים גם?", "Can you do it too?", "А ты сможешь?", "¿Puedes tú también?", "هل تستطيع أنت أيضًا؟"], "on_sub": ["כל אחד בטלפון שלו", "Each on your own phone", "Каждый со своего телефона", "Cada uno en su móvil", "كلٌّ من هاتفه"], "on_with": ["משחקים עם {n}", "Playing with {n}", "Игра с: {n}", "Jugando con {n}", "اللعب مع {n}"], "on_ver2": ["לשניכם צריכה להיות אותה גרסה של המשחק. סגרו ופתחו אותו מחדש כדי לעדכן", "You both need the same version of the game. Close it and open it again to update", "Нужна одинаковая версия игры. Закройте и откройте её снова, чтобы обновить", "Los dos necesitáis la misma versión. Cerrad el juego y abridlo de nuevo para actualizar", "يجب أن تكون لديكما النسخة نفسها. أغلقا اللعبة وافتحاها من جديد للتحديث"], "on_live": ["המשחק ממשיך אצל החבר גם כשהתפריט פתוח", "The game goes on for your friend while this menu is open", "У друга игра продолжается, пока меню открыто", "El juego sigue para tu amigo mientras el menú está abierto", "تستمر اللعبة عند صديقك أثناء فتح القائمة"], "a_new": ["הישג חדש:", "New achievement:", "Новое достижение:", "Nuevo logro:", "إنجاز جديد:"], "play_online": ["אונליין עם חבר", "Online with a friend", "Онлайн с другом", "Online con un amigo", "أونلاين مع صديق"], "on_desc": ["כל אחד בטלפון שלו: אחד מחזיק את הצד השמאלי של הטרמפולינה, השני את הימני, ומדברים תוך כדי.", "Each on their own phone: one holds the left side of the trampoline, the other the right, and you talk while you run.", "Каждый на своём телефоне: один держит левый край батута, другой правый, и можно переговариваться.", "Cada uno en su teléfono: uno sujeta el lado izquierdo de la cama y el otro el derecho, y habláis mientras corréis.", "كلٌّ على هاتفه: واحد يمسك الطرف الأيسر من الترامبولين والآخر الأيمن، وتتحدثان أثناء الركض."], "on_inv_txt": ["בוא להחזיק את הצד השני של הטרמפולינה! התינוקות כבר קופצים", "Come and hold the other side of the trampoline! The babies are already jumping", "Держи второй край батута! Малыши уже прыгают", "¡Ven a sujetar el otro lado de la cama elástica! Los bebés ya saltan", "تعال وامسك الطرف الآخر من الترامبولين! الأطفال يقفزون بالفعل"], "on_who": ["איזה צד אני מחזיק?", "Which side do I hold?", "Какой край держу я?", "¿Qué lado sujeto yo?", "أي طرف أمسك أنا؟"], "side_l": ["👈 שמאל", "👈 Left", "👈 Левый", "👈 Izquierdo", "👈 الأيسر"], "side_r": ["ימין 👉", "Right 👉", "Правый 👉", "Derecho 👉", "الأيمن 👉"], "on_pick": ["לבחור שלב", "Pick a level", "Выбрать уровень", "Elegir nivel", "اختيار مرحلة"], "who_t": ["מי מחזיק את הצד השני?", "Who holds the other side?", "Кто держит второй край?", "¿Quién sujeta el otro lado?", "من يمسك الطرف الآخر؟"], "m_solo": ["לבד", "Alone", "Один", "Solo", "وحدي"], "m_solo_d": ["אני מחזיק את שני הצדדים", "I hold both sides", "Держу оба края", "Sujeto los dos lados", "أمسك الطرفين"], "m_cpu": ["רובי, כבאי־מחשב", "Robi, the computer firefighter", "Роби, пожарный-компьютер", "Robi, el bombero robot", "روبي، رجل الإطفاء الآلي"], "m_cpu_d": ["הוא מחזיק את הצד הימני, וגם צועק", "He holds the right side, and shouts too", "Держит правый край и ещё кричит", "Sujeta el lado derecho y además grita", "يمسك الطرف الأيمن ويصرخ أيضًا"], "m_two": ["חבר, באותו טלפון", "A friend, same phone", "Друг, тот же телефон", "Un amigo, mismo teléfono", "صديق على الهاتف نفسه"], "m_two_d": ["שתי אצבעות, שני אנשים", "Two fingers, two people", "Два пальца, два человека", "Dos dedos, dos personas", "إصبعان وشخصان"], "robo": ["רובי", "Robi", "Роби", "Robi", "روبي"], "rl": ["שמאלה!", "Left!", "Влево!", "¡Izquierda!", "يسارًا!"], "rr": ["ימינה!", "Right!", "Вправо!", "¡Derecha!", "يمينًا!"], "ry": ["איזה צוות!", "What a team!", "Вот это команда!", "¡Vaya equipo!", "يا له من فريق!"], "rs1": ["אופס… זה היה שלך?", "Oops… was that yours?", "Ой… это был твой?", "Ups… ¿era tuyo?", "أوبس… هل كان لك؟"], "rs2": ["הייתה לי שמש בעיניים", "The sun was in my eyes", "Солнце в глаза светило", "Me daba el sol en los ojos", "كانت الشمس في عيني"], "j_cpu": ["נעים מאוד, רובי!", "Meet Robi!", "Знакомьтесь, Роби!", "¡Te presento a Robi!", "تعرّف على روبي!"], "jd_cpu": ["גוררים את הכבאי השמאלי עם אצבע אחת, ורובי מחזיק את הימני. הוא טוב, אבל לא מושלם. אם הוא צועק ״שמאלה!״, תקשיבו לו.", "Drag the left firefighter with one finger; Robi holds the right side. He is good, not perfect. If he shouts \"Left!\", listen.", "Ведите левого пожарного пальцем, а Роби держит правый край. Он хорош, но не идеален. Кричит «Влево!» — слушайте.", "Arrastra al bombero izquierdo con un dedo; Robi sujeta el derecho. Es bueno, no perfecto. Si grita «¡Izquierda!», hazle caso.", "اسحب رجل الإطفاء الأيسر بإصبع واحد، وروبي يمسك الأيمن. هو جيد لكنه ليس مثاليًا. إن صرخ «يسارًا!» فاستمع إليه."], "dt_mirror": ["במראה", "Mirrored", "Зеркало", "En espejo", "معكوس"], "dd_mirror": ["הבניין מימין והאמבולנס משמאל. בהצלחה.", "The building is on the right, the ambulance on the left. Good luck.", "Дом справа, скорая слева. Удачи.", "El edificio a la derecha y la ambulancia a la izquierda. Suerte.", "المبنى على اليمين والإسعاف على اليسار. حظًا سعيدًا."], "dt_small": ["טרמפולינה קטנה", "Tiny trampoline", "Маленький батут", "Cama pequeña", "ترامبولين صغير"], "dd_small": ["היא התכווצה בכביסה.", "It shrank in the wash.", "Он сел после стирки.", "Encogió al lavarla.", "انكمش في الغسيل."], "dt_dark": ["הפסקת חשמל", "Blackout", "Нет света", "Apagón", "انقطاع الكهرباء"], "dd_dark": ["רואים רק מה שקרוב לכבאים.", "You only see what is near the firefighters.", "Видно только рядом с пожарными.", "Solo se ve lo que está cerca de los bomberos.", "لا ترى إلا ما هو قريب من رجال الإطفاء."], "dt_fast": ["כולם ממהרים", "Everyone in a hurry", "Все спешат", "Todos con prisa", "الجميع مستعجلون"], "dd_fast": ["הכול מהיר יותר.", "Everything is faster.", "Всё быстрее.", "Todo va más rápido.", "كل شيء أسرع."], "dt_one": ["לב אחד", "One heart", "Одно сердце", "Un corazón", "قلب واحد"], "dd_one": ["נפילה אחת, וזהו.", "One fall and it is over.", "Одно падение, и всё.", "Una caída y se acabó.", "سقوط واحد وينتهي الأمر."], "a_save1": ["כבאי מתחיל", "Rookie", "Новичок", "Novato", "مبتدئ"], "a_save2": ["חבר של האמבולנס", "Friend of the ambulance", "Друг скорой", "Amigo de la ambulancia", "صديق الإسعاف"], "a_save3": ["גיבור העיר", "City hero", "Герой города", "Héroe de la ciudad", "بطل المدينة"], "ad_save": ["להציל {n}", "Save {n}", "Спасти: {n}", "Salva a {n}", "أنقذ {n}"], "a_perf": ["בול באמצע", "Bullseye", "В яблочко", "En el centro", "في الصميم"], "ad_perf": ["{n} תפיסות בדיוק באמצע", "{n} perfect catches", "{n} точных ловлей", "{n} capturas perfectas", "{n} التقاطة مثالية"], "a_combo": ["רצף בוער", "Hot streak", "Горячая серия", "Racha ardiente", "سلسلة ملتهبة"], "ad_combo": ["{n} תפיסות \"בול\" ברצף", "{n} perfect catches in a row", "{n} точных ловлей подряд", "{n} capturas perfectas seguidas", "{n} التقاطة مثالية متتالية"], "a_b": ["{n}: כבוי", "{n}: out", "{n}: потушен", "{n}: apagado", "{n}: انطفأ"], "ad_b": ["לנצח את הבוס", "Beat the boss", "Победить босса", "Vence al jefe", "اهزم الزعيم"], "a_star1": ["אוסף כוכבים", "Star collector", "Собиратель звёзд", "Coleccionista de estrellas", "جامع النجوم"], "a_star2": ["שמיים מלאים", "Full sky", "Полное небо", "Cielo lleno", "سماء مليئة"], "a_star3": ["מושלם", "Perfect", "Идеально", "Perfecto", "مثالي"], "ad_star": ["{n} כוכבים", "{n} stars", "{n} звёзд", "{n} estrellas", "{n} نجمة"], "a_hard1": ["לא מפחד", "Fearless", "Бесстрашный", "Sin miedo", "بلا خوف"], "a_hard2": ["עצבי פלדה", "Nerves of steel", "Стальные нервы", "Nervios de acero", "أعصاب من فولاذ"], "ad_hard": ["{n} שלבים ברמה קשה", "{n} levels on Hard", "{n} уровней на «Сложно»", "{n} niveles en Difícil", "{n} مراحل بالصعب"], "a_end1": ["משמרת לילה", "Night shift", "Ночная смена", "Turno de noche", "وردية ليلية"], "a_end2": ["אי אפשר לעצור", "Unstoppable", "Не остановить", "Imparable", "لا يمكن إيقافه"], "ad_end": ["להציל {n} במשחק אחד ב\"בלי סוף\"", "Save {n} in one Endless game", "Спасти {n} за одну игру «Без конца»", "Salva a {n} en una partida Sin fin", "أنقذ {n} في جولة واحدة بلا نهاية"], "a_cpu": ["החבר של רובי", "Robi's buddy", "Друг Роби", "Colega de Robi", "صديق روبي"], "ad_cpu": ["{n} ניצחונות עם רובי", "{n} wins with Robi", "{n} побед с Роби", "{n} victorias con Robi", "{n} انتصارات مع روبي"], "a_two": ["צוות אמיתי", "A real team", "Настоящая команда", "Un equipo de verdad", "فريق حقيقي"], "ad_two": ["{n} ניצחונות עם חבר באותו טלפון", "{n} wins with a friend on one phone", "{n} побед с другом на одном телефоне", "{n} victorias con un amigo en el mismo teléfono", "{n} انتصارات مع صديق على الهاتف نفسه"], "a_net": ["כבאים בלי גבולות", "Firefighters without borders", "Пожарные без границ", "Bomberos sin fronteras", "إطفائيون بلا حدود"], "ad_net": ["{n} ניצחונות באונליין", "{n} online wins", "{n} побед онлайн", "{n} victorias en línea", "{n} انتصارات عبر الإنترنت"], "a_day1": ["מתחילים את היום", "Good morning", "Доброе утро", "Buenos días", "صباح الخير"], "a_day7": ["שבוע שלם", "A whole week", "Целая неделя", "Una semana entera", "أسبوع كامل"], "ad_day": ["אתגר יומי: {n} ברצף", "Daily challenge: {n} in a row", "Испытание дня: {n} подряд", "Reto diario: {n} seguidos", "التحدي اليومي: {n} على التوالي"]};['he','en','ru','es','ar'].forEach(function(l,i){for(var k in X)LANG[l][k]=X[k][i];});})();
 /* RescueNest app shell (AppNest standard shell) */
 (function () {
 'use strict';
-var APP_VERSION = '0.3.0', E = window.RNE, R = window.RNR, KEY = 'rescue_data';
+var APP_VERSION = '0.4.0', E = window.RNE, R = window.RNR, KEY = 'rescue_data';
 var $ = function (id) { return document.getElementById(id); };
 
 /* ───── storage shim ───── */
@@ -511,7 +1018,7 @@ window.addEventListener('popstate', function () {
   if (hist.ignore > 0) { hist.ignore--; return; }
   hist.guard = false; goBack(); syncHistory();
 });
-var SCREEN_NAMES = { home: 'home', levels: 'levels', rules: 'r_title', settings: 'settings', about: 'about', game: 'home' };
+var SCREEN_NAMES = { home: 'home', levels: 'levels', rules: 'r_title', settings: 'settings', about: 'about', awards: 'awards', online: 'play_online', game: 'home' };
 function cur() { return nav[nav.length - 1]; }
 function show(id) {
   document.querySelectorAll('.screen').forEach(function (s) { s.classList.toggle('on', s.id === id); });
@@ -627,8 +1134,8 @@ function show_(S, V, mute) { S.ev.forEach(function (e) { var s = mute ? null : s
   else if (e.k === 'spit') { if (s) { noise(.4, .12, 900); bz(260, .35, .06, 90, 0, 'sawtooth'); } } else if (e.k === 'shoot') { if (s) { bz(260, .3, .12, 1100, 0, 'sine'); vib(20); } } else if (e.k === 'splash') { V.sh = .2; V.fx.push({ k: 'drops', x: e.x, y: -e.y, t: 0, d: .7 }); if (s) { noise(.4, .28, 2600); bz(300, .3, .1, 120, 0, 'square'); vib(40); } tx('t_hit', '#8fdcff', 50, 560); }
   else if (e.k === 'puddle') { V.fx.push({ k: 'drops', x: e.x, y: -20, t: 0, d: .5 }); if (s) noise(.2, .12, 2200); } else if (e.k === 'lift') { if (s) { s.gift(); vib(30); } tx('t_lift', '#bff5c8', 48); } else if (e.k === 'broke') { V.sh = .3; V.fx.push(e.f ? { k: 'star', x: e.x, y: -80, t: 0, d: .6, c: '#ff7a3a' } : { k: 'bits', x: e.x, y: -80, t: 0, d: .7 }); if (s) { s.broke(); vib(90); } tx('t_burn', '#ff9a6a', 54); } else if (e.k === 'smash') { V.fx.push(e.f ? { k: 'star', x: e.x, y: -20, t: 0, d: .5, c: '#ff7a3a' } : { k: 'bits', x: e.x, y: -20, t: 0, d: .6 }); if (s) s.smash(); } else if (e.k === 'gift') { V.fx.push({ k: 'star', x: e.x, y: -80, t: 0, d: .6 }); if (s) { s.gift(); vib(25); } tx('t_' + e.g, '#bff5c8', 52); } }); S.ev = []; }
 var OR = E.ORDER, WN = 5;
-function ST() { if (!D.set.two) return D.stars; return D.stars2 = D.stars2 || {}; }
-function nextLv() { for (var i = 0; i < OR.length; i++) if (!ST()[OR[i]]) return OR[i]; return OR[OR.length - 1]; }
+function ST() { if (!D.set.two && !Net.link) return D.stars; return D.stars2 = D.stars2 || {}; }
+function nextLv(two) { var q = two ? D.stars2 || {} : ST(); for (var i = 0; i < OR.length; i++) if (!q[OR[i]]) return OR[i]; return OR[OR.length - 1]; }
 function after(n) { var i = OR.indexOf(n); return i >= 0 && i < OR.length - 1 ? OR[i + 1] : 0; }
 function open_(n) { var i = OR.indexOf(n); return i % 11 === 0 || !!ST()[OR[i - 1]] || !!ST()[n]; } /* the first level of every world is open */
 function lname(n) { return n > 100 ? T('boss' + (n - 100)) : T('level', { n: n }); }
@@ -637,39 +1144,190 @@ function star3(n) { var h = ''; for (var i = 0; i < 3; i++) h += i < n ? '★' :
 
 /* ───── game ───── */
 var G = (function () {
-  var S, V, lv = 1, raf = 0, last = 0, on = false, held = 0, acc = 0, mv = { l: 0, r: 0, a: 0, d: 0 }, pts = {};
-  function start(n) { lv = n; S = E.make(n, { diff: D.set.diff, seed: n ? 0 : Math.floor(Math.random() * 1e9) + 1, w: n ? 0 : D.set.ew || 1, co: D.set.two }); pts = {}; V = R.make(); V.hint = D.set.hint; D.stats.games++; if (cur() !== 'game') go('game'); hud(true); $('ready').classList.remove('on'); stop(); on = false; R.draw($('cv'), S, V, 0); music.play(n > 100 ? 'boss' : n ? ['play', 'tall', 'castle', 'sea', 'space'][E.world(n) - 1] : 'endless'); music.duck(false); var nu = n ? E.lvl(n).nu : null; if (D.set.two && !D.tips.two) nu = 'two'; if (nu && !D.tips[nu]) card(nu); else ready(); }
-  function ready() { $('ready').innerHTML = '<b>' + (lv ? lname(lv) : T('endless')) + '</b><span>' + (S.boss ? T('b_goal') : lv ? T('save_n', { n: S.n }) : T('end_d')) + '</span>'; $('ready').dir = document.documentElement.dir; $('ready').classList.add('on'); setTimeout(function () { $('ready').classList.remove('on'); }, 1500); begin(); }
+  var S, V, lv = 1, raf = 0, last = 0, on = false, held = null, acc = 0, mv = { l: 0, r: 0, a: 0, d: 0 }, pts = {}, net = null, dl = null, cpu = null, myX = 300, ended = 0, sayT = 0, inEv = false;
+  function start(n, o) { o = o || {}; lv = n; net = o.net || null; dl = o.daily || null; cpu = !net && !dl && D.set.two && D.set.cpu ? {} : null; var N = net || {};
+    S = E.make(n, { diff: net ? net.diff : dl ? 'normal' : D.set.diff, seed: net ? net.seed : n ? 0 : Math.floor(Math.random() * 1e9) + 1, w: n ? 0 : net ? net.w : D.set.ew || 1, co: net ? 1 : !dl && D.set.two, small: dl && dl.t === 'small', fast: dl && dl.t === 'fast', one: dl && dl.t === 'one' });
+    if (net) { if (net.st) E.restore(S, net.st); net.r = window.RNB.create(S, net.me, net.f || 0); net.send = 0; net.gap = 0; net.wait = 0; net.f0 = -1; myX = net.me ? S.tr : S.tl; }
+    ended = 0; pts = {}; held = null; mv = { l: 0, r: 0, a: 0, d: 0 }; V = R.make(); V.hint = D.set.hint; V.dark = !!(dl && dl.t === 'dark'); R.mir(!!(dl && dl.t === 'mirror')); $('cv').classList.toggle('mir', !!(dl && dl.t === 'mirror')); V.me = net ? net.me : cpu ? 0 : -1; V.names = net ? (net.me ? [Net.mateName(), ''] : ['', Net.mateName()]) : cpu ? ['', T('robo')] : null;
+    if (!net || !net.st) D.stats.games++; if (cur() !== 'game') go('game'); $('netWait').classList.remove('on'); $('gTalk').classList.toggle('on', !!net); hud(true); $('ready').classList.remove('on'); stop(); on = false; R.draw($('cv'), S, V, 0); music.play(n > 100 ? 'boss' : n ? ['play', 'tall', 'castle', 'sea', 'space'][E.world(n) - 1] : 'endless'); music.duck(false);
+    var nu = n && !dl ? E.lvl(n).nu : null; if (net) nu = null; else if (cpu) { if (!D.tips.cpu) nu = 'cpu'; } else if (D.set.two && !dl && !D.tips.two) nu = 'two'; if (nu && !D.tips[nu]) card(nu); else ready(); }
+  function ready() { $('ready').innerHTML = '<b>' + (dl ? '📅 ' + T('dt_' + dl.t) : lv ? lname(lv) : T('endless')) + '</b><span>' + (S.boss ? T('b_goal') : lv ? T('save_n', { n: S.n }) : T('end_d')) + '</span>'; $('ready').dir = document.documentElement.dir; $('ready').classList.add('on'); setTimeout(function () { $('ready').classList.remove('on'); }, 1500); begin(); }
   function begin() { on = true; last = performance.now(); acc = 0; cancelAnimationFrame(raf); raf = requestAnimationFrame(loop); }
   function stop() { cancelAnimationFrame(raf); raf = 0; }
-  function card(k) { var m = modal('<div class="nw">' + T('newk') + '</div><canvas class="jp" data-pic="' + k + '"></canvas><h3>' + T('j_' + k) + '</h3><p style="line-height:1.5;font-size:17px">' + T('jd_' + k) + '</p><div class="btns"><button class="btn pri" id="kGo">' + T('go') + '</button></div>', { dismiss: false, onClose: function () { D.tips[k] = 1; save(); if (cur() === 'game' && S && !on) ready(); }, onBack: function () { closeModal(m); } }); pics(m.el); $q('#kGo', m.el).onclick = function () { closeModal(m); }; }
-  function loop(ts) { if (!on) return; raf = requestAnimationFrame(loop); var dt = Math.max(0, Math.min(.05, (ts - last) / 1000)); last = ts; if (S.co) { var k_ = 1500 * dt; S.tl = clampX(S.tl + (mv.d - mv.a) * k_); S.tr = clampX(S.tr + (mv.r - mv.l) * k_); } else if (mv.l || mv.r) S.tx = Math.max(150, Math.min(780, S.x + (mv.r - mv.l) * 1500 * dt * 2)); acc += dt; while (acc >= 1 / 60 && !S.over) { E.step(S, 1 / 60); acc -= 1 / 60; } show_(S, V); R.draw($('cv'), S, V, dt); hud(); if (S.over) { on = false; stop(); setTimeout(end, S.over > 0 ? 500 : 900); } }
-  var hk = ''; function hud(f) { var k = [S.hearts, S.saved, S.score, S.boss ? S.boss.hp : 0].join(); if (!f && k === hk) return; hk = k; var h = ''; for (var i = 0; i < Math.max(S.d.h, S.hearts); i++) h += '<i class="' + (i < S.hearts ? '' : 'no') + '">❤</i>'; $('gH').innerHTML = h; $('gS').innerHTML = '🚑 ' + S.saved + (lv && !S.boss ? '/' + S.n : ''); $('gB').classList.toggle('on', !!S.boss); if (S.boss) $q('i', $('gB')).style.width = Math.max(0, S.boss.hp / S.boss.max * 100) + '%'; $('gP').textContent = S.score; }
-  function end() { if (cur() !== 'game' || !S || !S.over) return; var w = S.over > 0, st = E.stars(S), ek = D.set.diff + (S.co ? '2' : ''), bk = lv + (S.co ? 'x' : ''), old = lv ? D.best[bk] || 0 : (D.endless[ek] || 0), val = lv ? S.score : S.saved, rec = val > old && (w || !lv); D.stats.saved += S.saved; D.stats.perf += S.perf; if (lv && w) { ST()[lv] = Math.max(ST()[lv] || 0, st); D.best[bk] = Math.max(old, val); } if (!lv) D.endless[ek] = Math.max(old, val); save(); music.duck(true); if (w || (!lv && rec)) { sfx.win(); vib([40, 60, 40, 60, 90]); } else sfx.lose();
-    var row = function (a, b) { return '<div class="stat"><span>' + a + '</span><b>' + b + '</b></div>'; }, m = modal((lv && w ? '<div class="stars">' + star3(st) + '</div>' : '<canvas class="jp sm" data-pic="' + (lv ? 'twin' : 'amb') + '"></canvas>') + '<h3>' + (lv ? (w ? T(S.boss ? 'winb' : S.lost ? 'win1' : 'win0') : T('lose')) : T('saved') + ': ' + S.saved) + '</h3>' + (w ? '' : '<p class="mut" style="margin:0 0 8px">' + T('lose_d') + '</p>') + (rec && old ? '<p class="rec">🏆 ' + T('newbest') + '</p>' : !lv && old ? '<p class="mut">' + T('best', { n: Math.max(old, val) }) + '</p>' : '') + row(T('saved'), S.saved + (lv && !S.boss ? '/' + S.n : '')) + row(T('fell'), S.lost) + row(T('perf'), S.perf) + row(T('score'), S.score) + '<div class="btns">' + (lv && w && after(lv) ? '<button class="btn pri" id="eN">' + T('next') + '</button>' : '') + '<button class="btn ' + (lv && w && after(lv) ? '' : 'pri') + '" id="eA">' + T('again') + '</button>' + (!lv ? '<button class="btn" id="eS">' + T('share') + '</button>' : '') + '<button class="btn" id="eH">' + T('quit') + '</button></div>', { dismiss: false, onBack: function () { closeModal(m); leave(); } }); pics(m.el); var b = function (i, f) { var x = $q('#' + i, m.el); if (x) x.onclick = function () { sfx.click(); f(); }; };
-    b('eN', function () { closeModal(m); start(after(lv)); }); b('eA', function () { closeModal(m); start(lv); }); b('eS', function () { share(T('sh_best', { n: S.saved })); }); b('eH', function () { closeModal(m); leave(); }); }
-  function leave() { on = false; stop(); S = null; if (cur() === 'game') nav.pop(); show(cur()); music.duck(false); music.play('menu'); syncHistory(); }
-  function pauseMenu() { if (modals.length || !S || S.over) return; on = false; stop(); music.duck(true); var stay = true, m = modal('<h3>⏸ ' + T('pause') + '</h3><div class="btns"><button class="btn pri" id="pGo">' + T('resume') + '</button><button class="btn" id="pRe">' + T('again') + '</button><button class="btn" id="pHow">' + T('r_title') + '</button><button class="btn" id="pMu">' + (D.set.music ? '🎵 ' : '🔇 ') + T('s_music') + '</button><button class="btn" id="pQ">' + T('quit') + '</button></div>', { onClose: function () { if (stay && S) { music.duck(false); begin(); } } }), b = function (i, f) { $q('#' + i, m.el).onclick = function () { sfx.click(); f(this); }; };
-    b('pGo', function () { closeModal(m); }); b('pRe', function () { stay = false; closeModal(m); start(lv); }); b('pHow', function () { tutorial(); }); b('pMu', function (x) { D.set.music = !D.set.music; save(); if (D.set.music) music.resume(); else music.stop(); x.textContent = (D.set.music ? '🎵 ' : '🔇 ') + T('s_music'); }); b('pQ', function () { stay = false; closeModal(m); leave(); }); }
+  function card(k) { var m = modal('<div class="nw">' + T('newk') + '</div><canvas class="jp" data-pic="' + (k === 'cpu' ? 'two' : k) + '"></canvas><h3>' + T('j_' + k) + '</h3><p style="line-height:1.5;font-size:17px">' + T('jd_' + k) + '</p><div class="btns"><button class="btn pri" id="kGo">' + T('go') + '</button></div>', { dismiss: false, onClose: function () { D.tips[k] = 1; save(); if (cur() === 'game' && S && !on && !net) ready(); }, onBack: function () { closeModal(m); } }); pics(m.el); $q('#kGo', m.el).onclick = function () { closeModal(m); }; }
+  function keys(dt) { var k = 1500 * dt; if (net) myX = clampX(myX + (mv.r + mv.d - mv.l - mv.a) * k); else if (S.co) { S.tl = clampX(S.tl + (mv.d - mv.a + (cpu ? mv.r - mv.l : 0)) * k); if (!cpu) S.tr = clampX(S.tr + (mv.r - mv.l) * k); } else if (mv.l || mv.r) S.tx = Math.max(150, Math.min(780, S.x + (mv.r - mv.l) * 3000 * dt)); }
+  function loop(ts) { if (!on) return; raf = requestAnimationFrame(loop); var raw = Math.max(0, (ts - last) / 1000), dt = Math.min(.05, raw); last = ts; keys(dt);
+    if (net) { netStep(Math.min(.25, raw)); if (!on) return; } else { acc += dt; while (acc >= 1 / 60 && !S.over) { if (cpu) talk(E.mate(S, cpu, 1 / 60)); E.step(S, 1 / 60); acc -= 1 / 60; } }
+    if (cpu && S.ev.some(function (e) { return e.k === 'fall'; })) say('rs' + (1 + Math.floor(Math.random() * 2)));
+    show_(S, V); R.draw($('cv'), S, V, dt); hud(); if (!net && S.over && !ended) fin(); }
+  function fin() { ended = 1; var s0 = S; setTimeout(function () { if (S === s0) { on = false; stop(); end(); } }, S.over > 0 ? 600 : 1000); }
+  /* the partner talks: he sees where you have to go */
+  function say(k) { V.say = { s: T(k), t: 0 }; sayT = 3.8; }
+  function talk(L) { sayT -= 1 / 60; if (sayT > 0 || !L) return; var need = L.x - S.tl, left = L.t - S.t; if (left < .9 && need < -20) say('rl'); else if (left < .9 && need > 285) say('rr'); else if (S.combo > 2 && Math.random() < .01) say('ry'); }
+  /* online: one tick for each 1/60; whoever is ahead waits a little */
+  function netStep(dt) { var r = net.r, live = Net.alive(), stuck = false; acc += dt * 60; if (r.ahead() > 1.5) acc -= .12; var c = 0; while (acc >= 1 && c++ < 16) { acc -= 1; if (!r.tick(myX)) { stuck = true; break; } } if (acc > 14) acc = 0;
+    net.wait = (stuck || !live) && !S.over ? net.wait + dt : 0; var w = net.wait > 1.2; $('netWait').classList.toggle('on', w); if (w) $('nwInfo').textContent = Net.info();
+    net.send -= dt; net.gap += dt; if (live && net.send <= 0) { var m = r.msg(); m.k = 'i'; m.e = net.ep; if (Net.fast(m) || net.gap > .6 && Net.send({ k: 'i2', m: m }) !== false) { net.send = Net.link && Net.link.relayed ? .085 : .045; net.gap = 0; } }
+    S.ev = r.events(); if (r.apart()) { if (Net.isHost()) { Net.back(); return; } Net.send({ k: 'sync' }); } if (S.over && !ended && r.done()) fin(); }
+  function onNet(m) { if (net && m.e === net.ep && !ended) net.r.recv(m); else if (net && m.e === net.ep) net.r.recv(m); }
+  var hk = ''; function hud(f) { var k = [S.hearts, S.saved, S.score, S.boss ? S.boss.hp : 0].join(); if (!f && k === hk) return; hk = k; var h = ''; for (var i = 0; i < Math.max(dl && dl.t === 'one' ? 1 : S.d.h, S.hearts); i++) h += '<i class="' + (i < S.hearts ? '' : 'no') + '">❤</i>'; $('gH').innerHTML = h; $('gS').innerHTML = '🚑 ' + S.saved + (lv && !S.boss ? '/' + S.n : ''); $('gB').classList.toggle('on', !!S.boss); if (S.boss) $q('i', $('gB')).style.width = Math.max(0, S.boss.hp / S.boss.max * 100) + '%'; $('gP').textContent = S.score; }
+  function end() { if (cur() !== 'game' || !S || !S.over) return; while (modals.length) closeModal(); var w = S.over > 0, st = E.stars(S), dif = net ? net.diff : D.set.diff, ek = dif + (S.co ? '2' : ''), bk = lv + (S.co ? 'x' : ''), old = lv ? D.best[bk] || 0 : (D.endless[ek] || 0), val = lv ? S.score : S.saved, rec = !dl && val > old && (w || !lv), t = D.stats;
+    t.saved += S.saved; t.perf += S.perf; t.combo = Math.max(t.combo || 0, S.best); if (S.co && (w || !lv && S.saved >= 20)) { if (net) t.net = (t.net || 0) + 1; else if (cpu) t.cpu = (t.cpu || 0) + 1; else t.two = (t.two || 0) + 1; } if (!lv) t.end = Math.max(t.end || 0, S.saved);
+    if (dl) { if (w) Daily.win(dl); } else { var sm = S.co ? (D.stars2 = D.stars2 || {}) : D.stars; if (lv && w) { sm[lv] = Math.max(sm[lv] || 0, st); D.best[bk] = Math.max(old, val); if (dif === 'hard') { D.hard = D.hard || {}; D.hard[lv] = 1; } } if (!lv) D.endless[ek] = Math.max(old, val); } save(); var nu = achCheck(); music.duck(true); if (w || (!lv && rec)) { sfx.win(); vib([40, 60, 40, 60, 90]); } else sfx.lose();
+    var row = function (a, b) { return '<div class="stat"><span>' + a + '</span><b>' + b + '</b></div>'; }, host = !net || Net.isHost(), nx = lv && w && !dl ? after(lv) : 0, m = modal((lv && w ? '<div class="stars">' + (dl ? '🏅' : star3(st)) + '</div>' : '<canvas class="jp sm" data-pic="' + (lv ? 'twin' : 'amb') + '"></canvas>') + '<h3>' + (dl && w ? T('d_win') : lv ? (w ? T(S.boss ? 'winb' : S.lost ? 'win1' : 'win0') : T('lose')) : T('saved') + ': ' + S.saved) + '</h3>' + (w ? '' : '<p class="mut" style="margin:0 0 8px">' + T('lose_d') + '</p>') + (dl && w ? '<p style="margin:0 0 6px">🔥 ' + T('streak', { n: Daily.streak() }) + ' · ' + T('d_tom') + '</p>' : '') + (rec && old ? '<p class="rec">🏆 ' + T('newbest') + '</p>' : !lv && old ? '<p class="mut">' + T('best', { n: Math.max(old, val) }) + '</p>' : '') + row(T('saved'), S.saved + (lv && !S.boss ? '/' + S.n : '')) + row(T('fell'), S.lost) + row(T('perf'), S.perf) + row(T('score'), S.score) + achNew(nu) + (host ? '' : '<p style="font-weight:700">' + T('on_wait_host') + '</p>') + '<div class="btns">' + (host && nx ? '<button class="btn pri" id="eN">' + T('next') + '</button>' : '') + (host ? '<button class="btn ' + (nx || dl && w ? '' : 'pri') + '" id="eA">' + T('again') + '</button>' : '') + (!lv && !net || dl && w ? '<button class="btn ' + (dl ? 'pri' : '') + '" id="eS">' + T(dl ? 'd_share' : 'share') + '</button>' : '') + '<button class="btn" id="eH">' + T(net ? 'on_back_room' : 'quit') + '</button></div>', { dismiss: false, onBack: function () { closeModal(m); quit(); } }); pics(m.el); var b = function (i, f) { var x = $q('#' + i, m.el); if (x) x.onclick = function () { sfx.click(); f(); }; }, q = dl, sv = S.saved;
+    b('eN', function () { closeModal(m); if (net) Net.begin(nx); else start(nx); }); b('eA', function () { closeModal(m); if (net) Net.begin(lv); else start(lv, { daily: dl }); }); b('eS', function () { if (q) Daily.share(q); else share(T('sh_best', { n: sv })); }); b('eH', function () { closeModal(m); quit(); }); }
+  function quit() { if (net) Net.send({ k: 'bye' }); leave(); }
+  function leave() { var was = net; on = false; stop(); S = null; net = null; dl = null; cpu = null; R.mir(false); $('netWait').classList.remove('on'); if (cur() === 'game') nav.pop(); if (was) while (nav.length > 1 && cur() !== 'online') nav.pop(); if (was && cur() !== 'online') nav.push('online'); show(cur()); music.duck(false); music.play('menu'); syncHistory(); }
+  function friendLeft() { if (!net) return; while (modals.length) closeModal(); leave(); snack(T('on_left'), 3500); }
+  function pauseMenu() { if (modals.length || !S || S.over) return; if (!net) { on = false; stop(); } music.duck(true); var stay = true, m = modal('<h3>' + (net ? '🌐 ' + esc(Net.mateName()) : '⏸ ' + T('pause')) + '</h3>' + (net ? '<p class="mut">' + T('on_live') + '</p>' : '') + '<div class="btns"><button class="btn pri" id="pGo">' + T('resume') + '</button>' + (net ? '' : '<button class="btn" id="pRe">' + T('again') + '</button>') + '<button class="btn" id="pHow">' + T('r_title') + '</button><button class="btn" id="pMu">' + (D.set.music ? '🎵 ' : '🔇 ') + T('s_music') + '</button><button class="btn" id="pQ">' + T(net ? 'on_back_room' : 'quit') + '</button></div>', { onClose: function () { if (stay && S) { music.duck(false); if (!net) begin(); } } }), b = function (i, f) { var x = $q('#' + i, m.el); if (x) x.onclick = function () { sfx.click(); f(this); }; };
+    b('pGo', function () { closeModal(m); }); b('pRe', function () { stay = false; closeModal(m); start(lv, { daily: dl }); }); b('pHow', function () { tutorial(); }); b('pMu', function (x) { D.set.music = !D.set.music; save(); if (D.set.music) music.resume(); else music.stop(); x.textContent = (D.set.music ? '🎵 ' : '🔇 ') + T('s_music'); }); b('pQ', function () { stay = false; closeModal(m); quit(); }); }
   function clampX(x) { return Math.max(60, Math.min(870, x)); }
-  function pt2(e, down) { if (!S || !V.v) return; var r = $('cv').getBoundingClientRect(), x = R.toX(V, (e.clientX - r.left) * $('cv').width / r.width), side = pts[e.pointerId]; if (down) { var used = Object.keys(pts).map(function (k) { return pts[k]; }); side = x < S.x ? 'tl' : 'tr'; if (used.indexOf(side) >= 0) side = side === 'tl' ? 'tr' : 'tl'; if (used.indexOf(side) >= 0) return; pts[e.pointerId] = side; } if (!side || !on) return; S[side] = clampX(x); }
-  function up2(e) { delete pts[e.pointerId]; }
-  $('stage').addEventListener('pointerup', up2); $('stage').addEventListener('pointercancel', up2);
-  var st = $('stage'); function pt(e) { if (S && S.co) return; if (S && on && V.v) { var r = $('cv').getBoundingClientRect(); S.tx = R.toX(V, (e.clientX - r.left) * $('cv').width / r.width); } }
-  st.addEventListener('pointerdown', function (e) { if (e.target.closest('button')) return; e.preventDefault(); if (S && S.co) { pt2(e, true); return; } held = e.pointerId; try { st.setPointerCapture(e.pointerId); } catch (x) {} pt(e); }); st.addEventListener('pointermove', function (e) { if (S && S.co) { pt2(e); return; } if (e.pointerId === held || (e.pointerType === 'mouse' && on)) pt(e); });
-  $('gPause').onclick = function () { pauseMenu(); };
-  document.addEventListener('keydown', function (e) { if (cur() !== 'game') return; if (e.key === 'ArrowLeft') mv.l = 1; else if (e.key === 'ArrowRight') mv.r = 1; else if (e.code === 'KeyA') mv.a = 1; else if (e.code === 'KeyD') mv.d = 1; else if ((e.key === 'p' || e.key === 'Escape') && !modals.length) pauseMenu(); else return; e.preventDefault(); }); document.addEventListener('keyup', function (e) { if (e.key === 'ArrowLeft') mv.l = 0; if (e.key === 'ArrowRight') mv.r = 0; if (e.code === 'KeyA') mv.a = 0; if (e.code === 'KeyD') mv.d = 0; });
+  function wx(e) { var r = $('cv').getBoundingClientRect(), x = (e.clientX - r.left) * $('cv').width / r.width; if (dl && dl.t === 'mirror') x = $('cv').width - x; return R.toX(V, x); }
+  function put(e, down) { if (!S || !V.v) return; var x = wx(e), side; if (net || cpu) { if (down && held === null) held = e.pointerId; if (e.pointerId !== held) return; if (net) myX = clampX(x); else if (on) S.tl = clampX(x); return; }
+    if (S.co) { side = pts[e.pointerId]; if (down) { var used = Object.keys(pts).map(function (k) { return pts[k]; }); side = x < S.x ? 'tl' : 'tr'; if (used.indexOf(side) >= 0) side = side === 'tl' ? 'tr' : 'tl'; if (used.indexOf(side) >= 0) return; pts[e.pointerId] = side; } if (side && on) S[side] = clampX(x); return; }
+    if (down) held = e.pointerId; if (on && (e.pointerId === held || e.pointerType === 'mouse')) S.tx = x; }
+  function up(e) { delete pts[e.pointerId]; if (e.pointerId === held) held = null; }
+  var st = $('stage'); st.addEventListener('pointerdown', function (e) { if (e.target.closest('button')) return; e.preventDefault(); try { st.setPointerCapture(e.pointerId); } catch (x) {} put(e, true); }); st.addEventListener('pointermove', function (e) { put(e, false); }); st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  $('gPause').onclick = function () { pauseMenu(); }; $('nwQuit').onclick = function () { quit(); };
+  var KEY = { ArrowLeft: 'l', ArrowRight: 'r', KeyA: 'a', KeyD: 'd' };
+  document.addEventListener('keydown', function (e) { if (cur() !== 'game') return; if (KEY[e.code]) mv[KEY[e.code]] = 1; else if ((e.code === 'KeyP' || e.key === 'Escape') && !modals.length) pauseMenu(); else return; e.preventDefault(); }); document.addEventListener('keyup', function (e) { if (KEY[e.code]) mv[KEY[e.code]] = 0; });
   window.addEventListener('resize', function () { if (S && cur() === 'game' && !on) R.draw($('cv'), S, V, 0); });
-  return { start: start, pauseMenu: pauseMenu, autoPause: function () { if (on) pauseMenu(); }, S: function () { return S; }, V: function () { return V; } };
+  return { start: start, pauseMenu: pauseMenu, autoPause: function () { if (on && !net) pauseMenu(); }, onNet: onNet, friendLeft: friendLeft, net: function () { return net; }, toast: function (s, ms) { snack(s, ms); }, lv: function () { return lv; }, S: function () { return S; }, V: function () { return V; } };
 })();
+
+/* ───── daily challenge: one level, one twist, the same for everyone on the same date ───── */
+var Daily = {
+  num: function (d) { d = d || new Date(); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); },
+  rnd: function (a) { a = Math.imul(a ^ a >>> 15, 2246822519); a = Math.imul(a ^ a >>> 13, 3266489917); return (a ^ a >>> 16) >>> 0; },
+  of: function (k) { var wd = (k + 4) % 7, h = this.rnd(k * 7919 + 13), w = h % 5, top = [4, 5, 6, 7, 8, 9, 10][wd], n = w * 10 + 1 + Math.max(0, top - 1 - (h >>> 8) % 4), t = ['mirror', 'small', 'dark', 'fast', 'one'][k % 5]; if (t === 'fast' || t === 'one') n = Math.max(w * 10 + 1, n - 2); return { k: k, n: n, t: t }; },
+  today: function () { return this.of(this.num()); }, st: function () { D.daily = D.daily || { days: {}, best: 0, total: 0 }; return D.daily; }, done: function (k) { return !!this.st().days[k]; },
+  streak: function () { var k = this.num(), n = 0; if (!this.done(k)) k--; while (this.done(k)) { n++; k--; } return n; },
+  win: function (q) { var s = this.st(); if (s.days[q.k]) return; s.days[q.k] = 1; s.total++; s.best = Math.max(s.best, this.streak()); for (var k in s.days) if (+k < q.k - 400) delete s.days[k]; save(); },
+  IC: { mirror: '🪞', small: '🤏', dark: '🔦', fast: '⏩', one: '❤️' },
+  week: function () { var k = this.num(), s = k - (k + 4) % 7, h = ''; for (var i = 0; i < 7; i++) h += '<i class="' + (this.done(s + i) ? 'on' : '') + (s + i === k ? ' now' : '') + '"><b>' + new Intl.DateTimeFormat(D.set.lang, { weekday: 'narrow', timeZone: 'UTC' }).format(new Date((s + i) * 864e5)) + '</b><u>' + (this.done(s + i) ? '★' : '·') + '</u></i>'; return '<div class="week">' + h + '</div>'; },
+  open: function () { var q = this.today(), m = modal('<h3>📅 ' + T('daily') + '</h3>' + this.week() + '<div class="dtw"><span>' + this.IC[q.t] + '</span><div><b>' + T('dt_' + q.t) + '</b><p>' + T('dd_' + q.t) + '</p></div></div><p style="margin:8px 0 0">' + T('level', { n: q.n }) + ' · ' + T('world' + E.world(q.n)) + '</p><p class="mut" style="margin:8px 0 0">' + (this.done(q.k) ? '✅ ' + T('d_done') + ' · ' : '') + '🔥 ' + T('streak', { n: this.streak() }) + '</p><div class="btns"><button class="btn pri" id="dGo">' + T(this.done(q.k) ? 'again' : 'play') + '</button><button class="btn" id="dNo">' + T('cancel') + '</button></div>'); $q('#dGo', m.el).onclick = function () { closeModal(m); if (Net.link) Net.leave(); G.start(q.n, { daily: q }); }; $q('#dNo', m.el).onclick = function () { closeModal(m); }; },
+  share: function (q) { share('🚒 RescueNest · ' + T('daily') + ' ' + new Date(q.k * 864e5).toISOString().slice(5, 10).split('-').reverse().join('.') + '\n' + this.IC[q.t] + ' ' + T('dt_' + q.t) + ' · ' + T('level', { n: q.n }) + ' ✅\n🔥 ' + T('streak', { n: this.streak() }) + '\n' + T('d_dare')); }
+};
+/* ───── achievements ───── */
+var ACH = (function () { var cnt = function (o, a, b) { var c = 0; for (var k in o) if (+k >= a && +k <= b && o[k]) c++; return c; }, s = function (k) { return function () { return D.stats[k] || 0; }; }, dy = function (k) { return function () { return Daily.st()[k] || 0; }; }, any = function (n) { return function () { return D.stars[n] || (D.stars2 || {})[n] ? 1 : 0; }; }, st = function () { var n = 0; for (var k in D.stars) n += D.stars[k]; return n; }, L = [['save1', '🚑', 10, s('saved')], ['save2', '🏥', 500, s('saved')], ['save3', '🎖️', 5000, s('saved')], ['perf', '🎯', 300, s('perf')], ['combo', '🔥', 25, s('combo')]];
+  ['🔥', '⛈️', '🐉', '🐙', '🛸'].forEach(function (i, w) { L.push(['b' + (w + 1), i, 1, any(101 + w)]); });
+  return L.concat([['star1', '⭐', 30, st], ['star2', '🌟', 90, st], ['star3', '👑', 165, st], ['hard1', '🌶️', 5, function () { return cnt(D.hard || {}, 1, 200); }], ['hard2', '☄️', 25, function () { return cnt(D.hard || {}, 1, 200); }], ['end1', '♾️', 40, s('end')], ['end2', '🚀', 100, s('end')], ['cpu', '🤖', 5, s('cpu')], ['two', '👥', 3, s('two')], ['net', '🌐', 3, s('net')], ['day1', '📅', 1, dy('total')], ['day7', '🏅', 7, dy('best')]]); })();
+function achCheck() { D.ach = D.ach || {}; var nu = ACH.filter(function (a) { return !D.ach[a[0]] && a[3]() >= a[2]; }); nu.forEach(function (a) { D.ach[a[0]] = today(); }); if (nu.length) save(); return nu; }
+function achCount() { return ACH.filter(function (a) { return D.ach && D.ach[a[0]]; }).length; }
+function achD(a) { return /^b\d$/.test(a[0]) ? [T('a_b', { n: T('boss' + a[0][1]) }), T('ad_b')] : [T('a_' + a[0]), T('ad_' + a[0].replace(/\d$/, ''), { n: a[2] })]; }
+function achNew(nu) { return nu.length ? '<div class="anew">' + nu.map(function (a) { return '<div><span>' + a[1] + '</span><b>' + T('a_new') + '</b> ' + achD(a)[0] + '</div>'; }).join('') + '</div>' : ''; }
+function renderAwards() { achCheck(); $('awCount').innerHTML = '<bdi>' + achCount() + '/' + ACH.length + '</bdi>'; $('awBody').innerHTML = '<div class="agrid">' + ACH.map(function (a) { var o = D.ach[a[0]], v = o ? a[2] : Math.min(a[2], a[3]()), t = achD(a); return '<div class="ac ' + (o ? 'on' : '') + '"><span>' + a[1] + '</span><div><b>' + t[0] + '</b><small>' + t[1] + '</small>' + (a[2] > 1 ? '<em><i style="width:' + v / a[2] * 100 + '%"></i></em><u><bdi>' + v + '/' + a[2] + '</bdi></u>' : '') + '</div></div>'; }).join('') + '</div>'; }
+
+/* ───── voice: hold the button and let go, or tap to start and tap again to send. Recorded, confirmed, loud ───── */
+var Voice = {
+  on: false, t0: 0, latch: false, wait: [], now: null,
+  note: function (s, ms) { if (cur() === 'game') G.toast(s, ms || 1800); else snack(s, ms || 1800); },
+  button: function (b) {
+    var me = this, id = null; b.classList.toggle('rec', me.on);
+    b.addEventListener('pointerdown', function (e) { e.preventDefault(); if (id !== null) return; id = e.pointerId; try { b.setPointerCapture(id); } catch (x) {} ac(); if (me.on || me.want) { me.want = false; me.latch = false; me.t0 = 0; if (Net.link) Net.link.recStop(); return; } if (!Net.ready()) { snack(T('on_waiting')); return; } me.t0 = Date.now(); me.latch = false; me.want = true; me.hush(); Promise.resolve(Net.link.recStart(20)).then(function (ok) { if (!ok) { me.want = false; me.t0 = 0; } else if (!me.want) Net.link.recStop(); }); });
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (k) { b.addEventListener(k, function (e) { if (e.pointerId !== id) return; id = null; if (!me.t0) return; if (me.on && Date.now() - me.t0 > 450) { me.want = false; me.t0 = 0; Net.link.recStop(); } else { me.latch = true; if (me.on) me.note('🔴 ' + T('v_rec2'), 3000); } }); });
+  },
+  state: function (on) { this.on = on; if (!on) { this.want = false; this.latch = false; } document.querySelectorAll('.tk,#vPtt').forEach(function (b) { b.classList.toggle('rec', on); }); if (on) { music.duck(true); this.note('🔴 ' + T(this.latch ? 'v_rec2' : 'v_rec'), this.latch ? 3000 : 1800); } else { this.note('', 1); music.duck(modals.length > 0); } },
+  stop: function () { this.want = false; this.wait = []; this.hush(); if (Net.link && this.on) Net.link.recStop(true); document.body.classList.remove('hear'); },
+  hush: function () { var n = this.now; this.now = null; if (n) try { n(); } catch (e) {} },
+  play: function (url) { // through the game's own sound engine: it is already allowed to play, and quiet speech can be made louder
+    var me = this, say = function (s) { Net.send({ k: 'vs', s: s }); }, a = null; try { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); a = AC; } catch (e) {}
+    var begin = function (dur) { music.duck(true); document.body.classList.add('hear'); me.note('🔊 ' + T('v_talking', { n: Net.mateName() }), dur * 1000 + 300); }, end = function () { document.body.classList.remove('hear'); music.duck(modals.length > 0); URL.revokeObjectURL(url); };
+    var plain = function () { var e = new Audio(url); e.onended = end; e.play().then(function () { begin(e.duration > 0 && e.duration < 60 ? e.duration : 3); say('ok'); me.now = function () { e.pause(); end(); }; }, function () { later(plain); }); };
+    var later = function (f) { say('wait'); me.wait.push(f); me.note('🔈 ' + T('v_tap'), 8000); };
+    if (!a) { plain(); return; }
+    fetch(url).then(function (r) { return r.arrayBuffer(); }).then(function (b) { return new Promise(function (ok, no) { a.decodeAudioData(b, ok, no); }); }).then(function (buf) {
+      var d = buf.getChannelData(0), pk = 0, sum = 0, i; for (i = 0; i < d.length; i += 4) { var v = Math.abs(d[i]); if (v > pk) pk = v; sum += v * v; } var rms = Math.sqrt(sum / (d.length / 4 || 1));
+      var go = function () { me.hush(); var s = a.createBufferSource(), g = a.createGain(), c = a.createDynamicsCompressor(); s.buffer = buf; g.gain.value = Math.max(1, Math.min(12, .2 / (rms || .001), 2.2 / (pk || .001))); s.connect(g); g.connect(c); c.connect(a.destination); s.onended = function () { if (me.now === off) me.now = null; end(); }; var off = function () { s.onended = null; s.stop(); end(); }; me.now = off; s.start(); begin(buf.duration); say(pk < .012 ? 'low' : 'ok'); };
+      if (a.state === 'running') { go(); return; } var t = setTimeout(function () { t = 0; if (a.state === 'running') go(); else later(go); }, 500); Promise.resolve(a.resume()).then(function () { if (t) { clearTimeout(t); go(); } }, function () {});
+    }).catch(plain);
+  }
+};
+document.addEventListener('pointerdown', function () { if (!Voice.wait.length) return; var w = Voice.wait; Voice.wait = []; try { if (AC) AC.resume(); } catch (e) {} setTimeout(function () { w[w.length - 1](); }, 80); }, true);
+/* ───── online: a room for two over NestLink. Only inputs travel (rollback.js); both phones run the same world ───── */
+var Net = {
+  link: null, status: 'off', roster: [], lastFail: null, mate: null,
+  ensure: function () {
+    if (this.link) return this.link; var self = this;
+    this.link = NestLink.create({
+      app: 'rescuenest', relay: true, version: APP_VERSION, maxPlayers: 2, name: function () { return D.set.name || ''; }, persist: function (s) { try { if (s && s.role === 'host') localStorage.setItem('rescue_room', JSON.stringify({ code: s.code, token: s.token, cid: s.cid, t: Date.now() })); } catch (e) {} },
+      onStatus: function (st) {
+        var was = self.status; self.status = st;
+        if (st === 'full' || st === 'error') { self.lastFail = st; setTimeout(function () { if (self.status === st && !G.net()) { self.leave(); self.render(); } }, 0); }
+        else if (st === 'open' && was !== 'open') { self.lastFail = null; self.hello(); } self.render();
+      },
+      onRoster: function (r) { self.roster = r; self.render(); }, onCode: function () { self.render(); }, onMessage: function (m) { self.onMessage(m); }, onFast: function (m) { if (m && m.k === 'i') G.onNet(m); },
+      onTalk: function (seat, on) { var e = $('talking'); if (e) e.textContent = on ? '🎙 ' + T('v_talking', { n: self.mateName() }) : ''; document.body.classList.toggle('hear', !!on); },
+      onVoiceMsg: function (url, sec, seat, mine) { if (mine) { Voice.note(T('v_sending'), 9000); URL.revokeObjectURL(url); } else Voice.play(url); }, onVoiceSent: function (ok) { if (!ok) Voice.note('✗ ' + T('v_fail'), 3500); }, onRecState: function (on) { Voice.state(on); },
+      onRelayNoLive: function () { snack(T('v_relay'), 4200); }, onMicError: function () { snack(T('v_denied'), 4000); }, onVersion: function () { snack(T('on_ver'), 4000); }
+    }); return this.link;
+  },
+  info: function () { var L = this.link, g = G.net(); return 'v' + APP_VERSION + ' · ' + (L ? (L.relayed ? 'relay' : 'direct') + ' · ' + this.status + (this.alive() ? '' : ' · no line') : 'off') + (g ? ' · ' + g.r.f + '/' + g.r.known + ' · ' + (g.ep % 1000) : ''); },
+  alive: function () { try { return this.link ? this.link.isLive() : false; } catch (e) { return false; } }, // the line itself, not the label of the last event
+  send: function (m) { if (this.link) try { this.link.send(m); } catch (e) {} }, fast: function (m) { if (this.link) try { return this.link.fast(m); } catch (e) {} return false; },
+  hello: function () { var g = G.net(); this.send({ k: 'hi', v: APP_VERSION, name: D.set.name || '', inG: g ? g.ep : 0 }); },
+  mateName: function () { return (this.mate && this.mate.name) || T('friend'); },
+  same: function () { return !this.mate || this.mate.v === APP_VERSION; },
+  ready: function () { return this.alive() && !!this.mate && this.same() && this.roster.filter(function (p) { return p.online; }).length >= 2; },
+  onMessage: function (m) {
+    if (!m) return; var g = G.net(); if (m.k === 'i2') { if (m.m) G.onNet(m.m); return; } // the quick lane was full for a while
+    if (m.k === 'hi') { this.mate = { name: String(m.name || '').slice(0, 14), v: m.v }; if (g && m.inG !== g.ep && (this.isHost() || !m.inG)) this.back(); this.render(); return; }
+    if (m.k === 'start') { if (!this.good(m)) return; while (modals.length) closeModal(); G.start(m.n, { net: { me: this.isHost() ? m.who : 1 - m.who, who: m.who, diff: m.diff, w: m.w, seed: m.seed, ep: m.ep, st: m.st, f: m.f } }); return; }
+    if (m.k === 'vs') { Voice.note((m.s === 'ok' ? '✓ ' : '') + T(m.s === 'ok' ? 'v_heard' : m.s === 'low' ? 'v_low' : 'v_wait', { n: this.mateName() }), 3000); return; }
+    if (m.k === 'bye') { G.friendLeft(); return; }
+    if (m.k === 'sync' && g && this.isHost()) this.back();
+  },
+  isHost: function () { return !!(this.link && this.link.session && this.link.session.role === 'host'); },
+  host: function () { this.lastFail = null; this.ensure().host(); this.render(); }, join: function (c) { this.lastFail = null; this.ensure().join(c); this.render(); },
+  restore: function () { // Android closed the page while the invite was being sent: same room, same code
+    var r = null; try { r = JSON.parse(localStorage.getItem('rescue_room')); } catch (e) {} if (!r || !r.code || Date.now() - r.t > 300000) return false;
+    this.ensure().resume({ role: 'host', code: r.code, token: r.token, seat: 0, cid: r.cid, roster: [{ seat: 0, name: D.set.name || '', online: true, cid: null, voice: false }], links: {} }); return true;
+  },
+  leave: function () { Voice.stop(); if (this.link) { try { this.link.close(); } catch (e) {} this.link = null; } try { localStorage.removeItem('rescue_room'); } catch (e) {} this.status = 'off'; this.roster = []; this.mate = null; document.body.classList.remove('hear'); },
+  good: function (m) { return (m.n === 0 || E.ORDER.indexOf(m.n) >= 0) && ['easy', 'normal', 'hard'].indexOf(m.diff) >= 0 && (m.w | 0) >= 0 && (m.w | 0) <= 5 && (m.who === 0 || m.who === 1) && (!m.st || typeof m.st === 'string' && m.st.length < 60000); },
+  begin: function (n) { var m = { k: 'start', n: n, diff: D.set.diff, w: n ? 0 : D.set.ew || 1, seed: n ? 0 : 1 + Math.floor(Math.random() * 1e9), who: D.onSide ? 1 : 0, ep: 1 + Math.floor(Math.random() * 1e9) }; this.send(m); while (modals.length) closeModal(); G.start(n, { net: { me: m.who, who: m.who, diff: m.diff, w: m.w, seed: m.seed, ep: m.ep } }); },
+  back: function () { // the friend's page was reloaded, or the worlds drifted apart: both go on from the last certain frame
+    var g = G.net(); if (!g || G.S().over) return; var s = g.r.sure(), m = { k: 'start', n: G.lv(), diff: g.diff, w: g.w, seed: g.seed, who: g.who, ep: 1 + Math.floor(Math.random() * 1e9), f: s.f, st: s.st }; this.send(m); G.start(m.n, { net: { me: g.me, who: g.who, diff: g.diff, w: g.w, seed: g.seed, ep: m.ep, f: s.f, st: s.st } }); },
+  render: function () { if (cur() === 'online') renderOnline(); else if (cur() === 'levels') RENDER.levels(); }
+};
+function renderOnline() {
+  var L = Net.link, st = Net.status, sess = L && L.session, isHost = Net.isHost(), active = sess && st !== 'off', h = '', q = $;
+  if (!active) {
+    h += '<div class="card" style="text-align:center"><canvas class="jp" data-pic="two"></canvas><p style="line-height:1.55;margin:6px 0 0">' + T('on_desc') + '</p></div><div class="card"><button class="btn pri" id="nHost">🏠 ' + T('on_host') + '</button></div><div class="card"><label for="nCode" style="font-weight:700;display:block;margin-bottom:8px">' + T('on_join') + '</label><div class="row"><input id="nCode" maxlength="5" autocapitalize="characters" autocomplete="off" placeholder="' + T('on_enter') + '"><button class="btn sm pri" id="nJoin" aria-label="join">➜</button></div></div>';
+    if (['notfound', 'full', 'error'].indexOf(Net.lastFail) >= 0) h += '<div class="card" style="color:var(--bad)">' + T('on_' + (Net.lastFail === 'error' ? 'err' : Net.lastFail)) + '</div>';
+  } else {
+    var seats = Net.roster.length ? Net.roster : isHost ? [{ seat: 0, name: D.set.name, online: true }] : [{ seat: 0, name: '', online: false }, { seat: 1, name: D.set.name, online: true }], ready = Net.ready();
+    h += '<div class="card" style="text-align:center"><div class="mut">' + T('on_code') + '</div><div class="ncode" dir="ltr">' + esc(sess.code || '') + '</div>' + (isHost && !ready ? '<div class="row" style="margin-top:10px"><button class="btn sm" id="nWa" style="flex:1">💬 ' + T('on_invite') + '</button><button class="btn sm" id="nCp" style="flex:1">🔗 ' + T('on_copy') + '</button></div><p class="mut" style="margin:10px 0 0">' + T('on_keep') + '</p>' : '') + '</div><div class="card">';
+    seats.forEach(function (p) { var ro = T(p.seat === 0 ? 'seat_host' : 'seat_guest'); h += '<div class="seat"><span class="dot ' + (p.online ? 'on' : '') + '"></span><b>' + esc(p.name || ro) + '</b><span class="mut">' + ro + (p.voice ? ' 🎙' : '') + '</span></div>'; });
+    if (seats.length < 2) h += '<div class="seat" style="opacity:.6"><span class="dot"></span>' + T('seat_empty') + '</div>';
+    h += '<p class="mut" style="margin:8px 0 0">' + ({ connecting: T('on_connecting'), waiting: T('on_waiting'), open: T('on_open'), reconnecting: T('on_reconn'), notfound: T('on_search') }[st] || '') + '</p>' + (st === 'open' && L.relayed ? '<p class="mut" style="margin:6px 0 0">↪️ ' + T('on_relay') + '</p>' : '') + (st !== 'open' && (L.problem === 'slow' || L.problem === 'net') ? '<p style="margin:8px 0 0;font-weight:700;color:var(--acc)">' + T('on_' + L.problem) + '</p>' : '') + (st === 'open' && !Net.same() ? '<p style="margin:8px 0 0;font-weight:700;color:var(--bad)">' + T('on_ver2') + '</p>' : '') + '</div>';
+    if (isHost) { var nx = nextLv(true); h += '<div class="card"><div class="fld"><label>' + T('on_who') + '</label><div class="chips">' + ['side_l', 'side_r'].map(function (k, i) { return '<button class="chip ' + ((D.onSide ? 1 : 0) === i ? 'on' : '') + '" data-who="' + i + '">' + T(k) + '</button>'; }).join('') + '</div></div><button class="btn pri" id="nStart" ' + (ready ? '' : 'disabled') + '>▶ ' + lname(nx) + '</button><button class="btn" id="nPick" style="margin-top:9px" ' + (ready ? '' : 'disabled') + '>⭐ ' + T('on_pick') + '</button><button class="btn" id="nEnd" style="margin-top:9px" ' + (ready ? '' : 'disabled') + '>♾️ ' + T('endless') + '</button></div>'; }
+    else h += '<div class="card" style="text-align:center;font-weight:700">' + T('on_wait_host') + '</div>';
+    h += '<div class="voice card"><button id="vPtt">🎙 ' + T('v_msg') + '</button><button id="vOpen" class="' + (L.openMic ? 'dn' : '') + '">🔓 ' + T('v_open') + '</button></div><p class="mut" id="talking" style="text-align:center;min-height:18px"></p><p class="mut" style="text-align:center;font-size:12.5px">' + T('v_how') + (L.relayed ? '' : ' ' + T('v_privacy')) + '</p><div class="abtn"><button class="btn bad" id="nLeave">' + T('on_leave') + '</button></div>';
+  }
+  var typed = $('nCode') ? $('nCode').value : ''; $('onBody').innerHTML = h; pics($('onBody')); if (typed && q('nCode')) q('nCode').value = typed;
+  if (q('nHost')) q('nHost').onclick = function () { ac(); Net.host(); }; if (q('nJoin')) q('nJoin').onclick = function () { var c = q('nCode').value.trim(); if (c.length >= 4) { ac(); Net.join(c); } };
+  if (q('nWa')) q('nWa').onclick = function () { openUrl('https://wa.me/?text=' + encodeURIComponent('🚒 RescueNest · ' + T('on_inv_txt') + '\n' + L.inviteURL())); };
+  if (q('nCp')) q('nCp').onclick = function () { try { navigator.clipboard.writeText(L.inviteURL()).then(function () { snack(T('on_copied')); }, function () { snack(L.inviteURL(), 5000); }); } catch (e) { snack(L.inviteURL(), 5000); } };
+  document.querySelectorAll('[data-who]').forEach(function (b) { b.onclick = function () { D.onSide = +b.getAttribute('data-who'); save(); sfx.click(); renderOnline(); }; });
+  if (q('nStart')) q('nStart').onclick = function () { ac(); Net.begin(nextLv(true)); }; if (q('nPick')) q('nPick').onclick = function () { go('levels'); }; if (q('nEnd')) q('nEnd').onclick = function () { endless(); }; if (q('nLeave')) q('nLeave').onclick = function () { Net.leave(); renderOnline(); };
+  var ptt = q('vPtt'), op = q('vOpen');
+  if (ptt) Voice.button(ptt);
+  if (op) op.onclick = function () { var on = !L.openMic; Promise.resolve(L.setOpenMic(on)).then(function (ok) { op.classList.toggle('dn', on && ok); }); };
+}
+
 function pics(el) { el.querySelectorAll('[data-pic]').forEach(function (c) { R.pic(c, c.dataset.pic); }); }
 
 /* ───── screens ───── */
+function play_(n) { if (Net.link && Net.status !== 'off') { if (!Net.isHost()) snack(T('on_wait_host')); else if (Net.ready()) Net.begin(n); else snack(T('on_waiting')); } else G.start(n); }
+function openUrl(u) { var a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); }
+function endless() { var m = modal('<h3>' + T('endless') + '</h3><p class="mut">' + T('end_w') + '</p><div class="btns">' + [1, 2, 3, 4, 5].map(function (w) { return '<button class="btn" data-ew="' + w + '">' + T('world' + w) + '</button>'; }).join('') + '</div>'); m.el.querySelectorAll('[data-ew]').forEach(function (b) { b.onclick = function () { D.set.ew = +b.dataset.ew; save(); closeModal(m); play_(0); }; }); }
+function mates() { var it = [['solo', '🧍', 0, 0], ['cpu', '🤖', 1, 1], ['two', '👥', 1, 0]], m = modal('<h3>' + T('who_t') + '</h3><div class="btns">' + it.map(function (a) { var on = !!D.set.two === !!a[2] && (!a[2] || !!D.set.cpu === !!a[3]); return '<button class="mb ' + (on ? 'sel2' : '') + '" data-m="' + a[0] + '"><span class="em">' + a[1] + '</span><span>' + T('m_' + a[0]) + '<small>' + T('m_' + a[0] + '_d') + '</small></span></button>'; }).join('') + '<button class="mb" data-m="net"><span class="em">🌐</span><span>' + T('play_online') + '<small>' + T('on_sub') + '</small></span></button></div>'); m.el.querySelectorAll('[data-m]').forEach(function (b) { b.onclick = function () { sfx.click(); closeModal(m); var a = it.find(function (x) { return x[0] === b.dataset.m; }); if (!a) { go('online'); return; } if (Net.link) Net.leave(); D.set.two = a[2]; D.set.cpu = a[3]; save(); RENDER.home(); }; }); }
 var RENDER = {
-  home: function () { var n = nextLv(), e = D.endless[D.set.diff + (D.set.two ? '2' : '')] || 0; $('hTwo').classList.toggle('on2', !!D.set.two); $('hTwoSub').textContent = T(D.set.two ? 'two_on' : 'two_off'); $('hPlaySub').textContent = lname(n); $('hLvSub').textContent = T('stars_n', { n: total(), m: OR.length * 3 }); $('hEnSub').textContent = e ? T('best', { n: e }) : T('end_d'); },
-  levels: function () { var D_ = ST(), h = D.set.two ? '<div class="twb">👥 ' + T('two') + '</div>' : ''; for (var w = 1; w <= WN; w++) { h += '<div class="wh"><b>' + T('world' + w) + '</b><small>' + T('wd' + w) + '</small></div><div class="lgrid">' + OR.slice((w - 1) * 11, w * 11).map(function (n) { var o = open_(n), b = n > 100; return '<button class="lt ' + (b ? 'bs ' : '') + (o ? 'open' : 'lock') + '" data-lv="' + n + '"' + (o ? '' : ' disabled') + '>' + (b ? '<canvas data-pic="b' + (n - 100) + '"></canvas><span class="bn">' + (o ? '' : '🔒 ') + lname(n) + '</span>' : o ? n : '🔒') + '<span class="st">' + (D_[n] ? star3(D_[n]) : '') + '</span></button>'; }).join('') + '</div>'; } $('lgrid').innerHTML = h; pics($('lgrid')); $('lvStars').textContent = total() + '/' + OR.length * 3 + ' ★'; $('lgrid').querySelectorAll('[data-lv]').forEach(function (b) { b.onclick = function () { sfx.click(); G.start(+b.dataset.lv); }; }); },
-  rules: function () { $('rulesBody').innerHTML = '<div class="card"><p>' + [1, 2, 3].map(function (i) { return T('tut' + i); }).join('</p><p>') + '</p></div>' + ['baby', 'umb', 'fat', 'twin', 'cat', 'gran', 'peng', 'alien', 'pot', 'fire', 'wind', 'wave', 'space', 'gift', 'heli', 'water', 'two'].map(function (k) { return '<div class="card jr"><canvas data-pic="' + (k === 'gift' ? 'wide' : k) + '"></canvas><div><b>' + T('j_' + k) + '</b><p>' + T('jd_' + k) + '</p></div></div>'; }).join(''); pics($('rulesBody')); },
-  settings: renderSettings, about: renderAbout
+  home: function () { var n = nextLv(), e = D.endless[D.set.diff + (D.set.two ? '2' : '')] || 0; $('hTwo').classList.toggle('on2', !!D.set.two); $('hTwoSub').textContent = T(D.set.two ? (D.set.cpu ? 'm_cpu' : 'm_two') : 'two_off'); $('hDaySub').textContent = Daily.done(Daily.num()) ? '✅ ' + T('streak', { n: Daily.streak() }) : T('dt_' + Daily.today().t); $('hAwSub').innerHTML = '<bdi>' + achCount() + '/' + ACH.length + '</bdi>'; $('hPlaySub').textContent = lname(n); $('hLvSub').textContent = T('stars_n', { n: total(), m: OR.length * 3 }); $('hEnSub').textContent = e ? T('best', { n: e }) : T('end_d'); },
+  levels: function () { var D_ = ST(), h = Net.link ? '<div class="twb">🌐 ' + esc(T('on_with', { n: Net.mateName() })) + '</div>' : D.set.two ? '<div class="twb">👥 ' + T(D.set.cpu ? 'm_cpu' : 'm_two') + '</div>' : ''; for (var w = 1; w <= WN; w++) { h += '<div class="wh"><b>' + T('world' + w) + '</b><small>' + T('wd' + w) + '</small></div><div class="lgrid">' + OR.slice((w - 1) * 11, w * 11).map(function (n) { var o = open_(n), b = n > 100; return '<button class="lt ' + (b ? 'bs ' : '') + (o ? 'open' : 'lock') + '" data-lv="' + n + '"' + (o ? '' : ' disabled') + '>' + (b ? '<canvas data-pic="b' + (n - 100) + '"></canvas><span class="bn">' + (o ? '' : '🔒 ') + lname(n) + '</span>' : o ? n : '🔒') + '<span class="st">' + (D_[n] ? star3(D_[n]) : '') + '</span></button>'; }).join('') + '</div>'; } $('lgrid').innerHTML = h; pics($('lgrid')); $('lvStars').textContent = total() + '/' + OR.length * 3 + ' ★'; $('lgrid').querySelectorAll('[data-lv]').forEach(function (b) { b.onclick = function () { sfx.click(); play_(+b.dataset.lv); }; }); },
+  rules: function () { $('rulesBody').innerHTML = '<div class="card"><p>' + [1, 2, 3].map(function (i) { return T('tut' + i); }).join('</p><p>') + '</p></div>' + ['baby', 'umb', 'fat', 'twin', 'cat', 'gran', 'peng', 'alien', 'pot', 'fire', 'wind', 'wave', 'space', 'gift', 'heli', 'water', 'two', 'cpu'].map(function (k) { return '<div class="card jr"><canvas data-pic="' + (k === 'gift' ? 'wide' : k === 'cpu' ? 'two' : k) + '"></canvas><div><b>' + T('j_' + k) + '</b><p>' + T('jd_' + k) + '</p></div></div>'; }).join(''); pics($('rulesBody')); },
+  settings: renderSettings, about: renderAbout, awards: renderAwards, online: function () { renderOnline(); }
 };
 function tutorial() { var i = 1, P = ['', 'team', 'amb', 'twin'], m = modal('<div id="tt"></div>', { onClose: function () { D.tut = true; save(); } }); (function d() { $q('#tt', m.el).innerHTML = '<canvas class="jp" data-pic="' + P[i] + '"></canvas><p style="line-height:1.55;font-size:17px;min-height:78px">' + T('tut' + i) + '</p><div class="dots">' + [1, 2, 3].map(function (j) { return '<i class="' + (j === i ? 'on' : '') + '"></i>'; }).join('') + '</div><button class="btn pri" id="tN">' + T(i < 3 ? 'resume' : 'got') + '</button>'; pics(m.el); $q('#tN', m.el).onclick = function () { sfx.click(); if (++i > 3) closeModal(m); else d(); }; })(); }
 function renderSettings() { var s = D.set, chip = function (k, v, n) { return '<button class="chip ' + (s[k] === v ? 'on' : '') + '" data-set="' + k + '" data-v="' + v + '">' + n + '</button>'; }, tg = function (k, i) { return '<div class="sw"><span>' + i + ' ' + T('s_' + k) + '</span><button class="tg2 ' + (s[k] ? 'on' : '') + '" data-tog="' + k + '" aria-label="' + T('s_' + k) + '"></button></div>'; };
@@ -683,12 +1341,13 @@ function share(s) { var u = /^https?:/.test(location.protocol) ? location.origin
 function today() { return new Date().toISOString().slice(0, 10); }
 function exportBackup() { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'rescuenest', version: APP_VERSION, user: D.set.name || '', date: new Date().toISOString(), data: D }, null, 1)], { type: 'application/json' })); a.download = 'rescuenest-backup-' + today() + '.json'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); snack(T('exported')); }
 $('fileIn').addEventListener('change', function () { var f = this.files[0]; this.value = ''; if (!f) return; var rd = new FileReader(); rd.onload = function () { try { var j = JSON.parse(rd.result); if (j.app !== 'rescuenest' || !j.data || j.data.v !== 1) throw 0; confirmBox(T('import_c'), function () { D = merge(defData(), j.data); save(); applyLang(); applyTheme(); renderSettings(); snack(T('import_ok')); }); } catch (e) { snack(T('import_bad')); } }; rd.readAsText(f); });
-$('hPlay').onclick = function () { sfx.click(); G.start(nextLv()); }; $('hEnd').onclick = function () { sfx.click(); var m = modal('<h3>' + T('endless') + '</h3><p class="mut">' + T('end_w') + '</p><div class="btns">' + [1, 2, 3, 4, 5].map(function (w) { return '<button class="btn" data-ew="' + w + '">' + T('world' + w) + '</button>'; }).join('') + '</div>'); m.el.querySelectorAll('[data-ew]').forEach(function (b) { b.onclick = function () { D.set.ew = +b.dataset.ew; save(); closeModal(m); G.start(0); }; }); }; $('hTwo').onclick = function () { sfx.click(); D.set.two = !D.set.two; save(); RENDER.home(); }; $('hSet').onclick = function () { sfx.click(); go('settings'); }; $('hAbout').onclick = function () { sfx.click(); go('about'); };
+$('hPlay').onclick = function () { sfx.click(); play_(nextLv()); }; $('hEnd').onclick = function () { sfx.click(); endless(); }; $('hDay').onclick = function () { sfx.click(); Daily.open(); }; $('hTwo').onclick = function () { sfx.click(); mates(); }; Voice.button($('gTalk')); $('hSet').onclick = function () { sfx.click(); go('settings'); }; $('hAbout').onclick = function () { sfx.click(); go('about'); };
 document.querySelectorAll('.ver').forEach(function (e) { e.textContent = APP_VERSION; });
 if (!store.get(KEY)) { var nl = (navigator.language || 'he').slice(0, 2); if (nl === 'iw') nl = 'he'; if (LANG[nl]) D.set.lang = nl; }
 applyTheme(); applyLang(); show('home'); syncHistory(); if (!D.tut) tutorial();
+(function () { var sp = new URLSearchParams(location.search), qj = sp.get('join'); if (!qj) { if (Net.restore()) setTimeout(function () { while (modals.length) closeModal(); go('online'); }, 60); return; } D.tut = true; setTimeout(function () { while (modals.length) closeModal(); go('online'); Net.join(qj); try { sp.delete('join'); var x = sp.toString(); history.replaceState(history.state, '', location.pathname + (x ? '?' + x : '')); } catch (e) {} }, 60); })();
 if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(function () {});
-window.__rn = { D: function () { return D; }, setD: function (f) { f(D); save(); }, G: G, nav: function () { return nav; }, go: go, pilot: pilot };
+window.__rn = { Net: Net, Daily: Daily, ACH: ACH, start: function (n, o) { G.start(n, o); }, D: function () { return D; }, setD: function (f) { f(D); save(); }, G: G, nav: function () { return nav; }, go: go, pilot: pilot };
 })();
 </script>
 </body>
